@@ -1,6 +1,6 @@
 (setup)=
 # How to install MOSHPIT
-MOSHPIT is available as a `rachis` distribution. You can find detailed installation instructions 
+MOSHPIT is available as a [`rachis`](https://rachis.org) distribution. You can find detailed installation instructions 
 on the [rachis-library](https://library.rachis.org/quickstart/moshpit) page. 
 
 ## Quick start

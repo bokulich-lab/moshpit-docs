@@ -174,7 +174,7 @@ mosh annotate multiply-tables \
 ## Let's have a look at our CAZymes functional diversity!
 We will start by calculating a Bray-curtis dissimilarity matrix to measure the dissimilarity between each sample, based on 
 observed frequency of different CAZyme annotations in each sample. To do this we will need the `diversity` and `emperor` plugins 
-from the QIIME 2 distribution - see [here](https://library.rachis.org/quickstart/qiime2) for installation instructions.
+from the [QIIME 2](https://qiime2.org) distribution - see [here](https://library.rachis.org/quickstart/qiime2) for installation instructions.
 
 ```{code} bash
 mosh diversity beta \
