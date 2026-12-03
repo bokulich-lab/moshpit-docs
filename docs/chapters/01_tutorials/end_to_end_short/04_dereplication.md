@@ -13,7 +13,7 @@ can think of those sketches as tiny representations of our genomes (_sourmash_ c
 much smaller space):
 
 ```{code} bash
-qiime sourmash compute \
+mosh sourmash compute \
     --i-sequence-file mags-filtered.qza \
     --p-ksizes 105 \
     --p-scaled 100 \
@@ -24,14 +24,14 @@ qiime sourmash compute \
 Then, we compare all of those sketches (genomes) to one another to generate a matrix of pairwise distances between our MAGs:
 
 ```{code} bash
-qiime sourmash compare \
+mosh sourmash compare \
     --i-min-hash-signature min-hash.qza \
     --p-ksize 105 \
     --o-compare-output min-hash-compare.qza \
     --verbose
 ```
 
-Finally, we dereplicate the genomes using the distance matrix and a fixed similarity threshold—the last action will 
+Finally, we dereplicate the genomes using the distance matrix and a fixed similarity threshold—the last [action](https://news.rachis.org/en/latest/glossary/#term-action) will 
 simply choose the most complete genome from all the genomes belonging to the same cluster, given a similarity threshold:
 
 ```{code} bash

@@ -6,7 +6,7 @@ authors:
 # Quality control at every step
 
 ::::{tip} Goal
-A reference for the QC actions available at every stage of a MOSHPIT workflow—from raw reads through to dereplicated MAGs. Use it to identify which actions are relevant to your situation and where to find detailed usage examples.
+A reference for the QC [actions](https://news.rachis.org/en/latest/glossary/#term-action) available at every stage of a MOSHPIT workflow—from raw reads through to dereplicated MAGs. Use it to identify which actions are relevant to your situation and where to find detailed usage examples.
 ::::
 
 Metagenomic analysis involves many stages, each with its own quality concerns.
@@ -19,11 +19,11 @@ The [end-to-end tutorial](assembly) intentionally skips read-level QC to keep th
 
 ## Stage 1 — Raw read quality control
 
-**Goal:** Produce quality-trimmed reads and generate a MultiQC visualization of read quality metrics.
+**Goal:** Produce quality-trimmed reads and generate a MultiQC [visualization](https://news.rachis.org/en/latest/glossary/#term-visualization) of read quality metrics.
 
 ### Inspect read quality (no trimming)
 
-Run [`process-seqs`](#q2-action-fastp-process-seqs) from the [fastp](#q2-plugin-fastp) plugin in report-only mode to understand the quality of your reads before modifying them:
+Run [`process-seqs`](#q2-action-fastp-process-seqs) from the [fastp](#q2-plugin-fastp) [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin) in report-only mode to understand the quality of your reads before modifying them:
 
 ```{code} bash
 mosh fastp process-seqs \
@@ -231,7 +231,7 @@ After dereplication, you can apply quality filtering again to the dereplicated s
 :class: dropdown
 [q2-checkm](https://github.com/bokulich-lab/q2-checkm) uses the CheckM v1 marker gene approach and requires a separate installation:
 ```{code} bash
-qiime checkm evaluate-bins \
+mosh checkm evaluate-bins \
     --i-bins cache:mags \
     --p-threads 4 \
     --o-visualization checkm-results.qzv \
@@ -252,7 +252,7 @@ See [How to bin MAGs](bin-mags) for the complete binning workflow with BUSCO eva
 
 ## Stage 5 — Taxonomy-based filtering (optional)
 
-**Goal:** Filter Kraken 2 reports and outputs by sample metadata and/or by minimum relative abundance of classified taxa.
+**Goal:** Filter Kraken 2 reports and outputs by [sample metadata](https://news.rachis.org/en/latest/glossary/#term-sample-metadata) and/or by minimum relative abundance of classified taxa.
 
 After running [`classify-kraken2`](../../refs/plugins/annotate.md#q2-action-annotate-classify-kraken2), use [`filter-kraken2-results`](../../refs/plugins/annotate.md#q2-action-annotate-filter-kraken2-results) to drop low-abundance taxa from reports (and the corresponding hits from the outputs) before downstream steps such as Bracken or barplots:
 

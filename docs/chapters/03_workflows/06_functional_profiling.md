@@ -34,7 +34,7 @@ Characterize the metabolic and functional capacity of your metagenomic samples. 
 The three approaches are complementary. HUMAnN 3 captures the full functional potential of all reads (including those from organisms that could not be assembled). Contig-based EggNOG annotation provides a quick gene-centric view of functional potential directly from assembled sequences, without waiting for binning. MAG-based EggNOG annotation is genome-resolved and links functions to specific reconstructed genomes, but requires the full assembly and binning pipeline.
 
 ::::{note} Prerequisites
-**Path A (HUMAnN 3):** Quality-filtered reads and the [q2-humann3](https://library.qiime2.org/plugins/bokulich-lab/q2-humann3) plugin (separate installation).
+**Path A (HUMAnN 3):** Quality-filtered reads and the [q2-humann3](https://library.rachis.org/plugins/bokulich-lab/q2-humann3) [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin) (separate installation).
 **Path B (EggNOG, contig-based):** Assembled contigs from [contig assembly](assemble-contigs).
 **Path C (EggNOG, MAG-based):** Dereplicated MAGs from [binning](bin-mags) and [dereplication](dereplicate-and-abundance).
 ::::
@@ -44,7 +44,7 @@ The three approaches are complementary. HUMAnN 3 captures the full functional po
 ## Path A — Read-based functional profiling with HUMAnN 3
 
 :::{attention}
-HUMAnN 3 is provided by the separate [q2-humann3](https://library.qiime2.org/plugins/bokulich-lab/q2-humann3) plugin, which requires a separate installation from the core MOSHPIT distribution. The databases are large (tens of GB) and the analysis is compute-intensive; running on an HPC cluster is recommended.
+HUMAnN 3 is provided by the separate [q2-humann3](https://library.rachis.org/plugins/bokulich-lab/q2-humann3) plugin, which requires a separate installation from the core MOSHPIT [distribution](https://news.rachis.org/en/latest/glossary/#term-distribution). The databases are large (tens of GB) and the analysis is compute-intensive; running on an HPC cluster is recommended.
 :::
 
 ### Step A1 — Download databases
@@ -52,17 +52,17 @@ HUMAnN 3 is provided by the separate [q2-humann3](https://library.qiime2.org/plu
 Fetch the ChocoPhlAn, MetaPhlAn, and UniRef databases with `download-chocophlan-database`, `download-metaphlan-database`, and `download-translated-search-database`:
 
 ```{code} bash
-qiime humann3 download-chocophlan-database \
+mosh humann3 download-chocophlan-database \
     --o-database cache:chocophlan_db \
     --verbose
 
-qiime humann3 download-metaphlan-database \
+mosh humann3 download-metaphlan-database \
     --p-index latest \
     --p-cpus 4 \
     --o-database cache:metaphlan_db \
     --verbose
 
-qiime humann3 download-translated-search-database \
+mosh humann3 download-translated-search-database \
     --p-build uniref90_diamond \
     --o-database cache:uniref_db \
     --verbose
@@ -73,7 +73,7 @@ qiime humann3 download-translated-search-database \
 `````{tab-set}
 ````{tab-item} With parsl parallelization
 ```{code} bash
-qiime humann3 run-humann \
+mosh humann3 run-humann \
     --i-reads cache:reads \
     --i-nucleotide-database cache:chocophlan_db \
     --i-translated-search-database cache:uniref_db \
@@ -90,7 +90,7 @@ qiime humann3 run-humann \
 ````
 ````{tab-item} Without parallelization
 ```{code} bash
-qiime humann3 run-humann \
+mosh humann3 run-humann \
     --i-reads cache:reads \
     --i-nucleotide-database cache:chocophlan_db \
     --i-translated-search-database cache:uniref_db \
@@ -108,25 +108,25 @@ qiime humann3 run-humann \
 
 ### Step A3 — Visualize results
 
-Convert the stratified HUMAnN tables into standard QIIME 2 feature tables using the [sapienns](#q2-plugin-sapienns) plugin ([`humann-pathway`](#q2-action-sapienns-humann-pathway), [`humann-genefamily`](#q2-action-sapienns-humann-genefamily), and [`metaphlan-taxon`](#q2-action-sapienns-metaphlan-taxon)):
+Convert the stratified HUMAnN tables into standard feature tables using the [sapienns](#q2-plugin-sapienns) plugin ([`humann-pathway`](#q2-action-sapienns-humann-pathway), [`humann-genefamily`](#q2-action-sapienns-humann-genefamily), and [`metaphlan-taxon`](#q2-action-sapienns-metaphlan-taxon)):
 
 ```{code} bash
 # Pathway abundances
-qiime sapienns humann-pathway \
+mosh sapienns humann-pathway \
     --i-pathway-table cache:humann_path_abundance \
     --p-destratify \
     --o-table cache:humann_pathways_table \
     --o-taxonomy cache:humann_pathways_taxonomy \
     --verbose
 
-qiime taxa barplot \
+mosh taxa barplot \
     --i-table cache:humann_pathways_table \
     --i-taxonomy cache:humann_pathways_taxonomy \
     --o-visualization humann-pathways-barplot.qzv \
     --verbose
 
 # Gene families
-qiime sapienns humann-genefamily \
+mosh sapienns humann-genefamily \
     --i-genefamily-table cache:humann_gene_families \
     --p-destratify \
     --o-table cache:humann_genefamilies_table \
@@ -134,14 +134,14 @@ qiime sapienns humann-genefamily \
     --verbose
 
 # MetaPhlAn taxonomic profile (species level)
-qiime sapienns metaphlan-taxon \
+mosh sapienns metaphlan-taxon \
     --i-stratified-table cache:humann_metaphlan_profile \
     --p-level 7 \
     --o-table cache:metaphlan_table \
     --o-taxonomy cache:metaphlan_taxonomy \
     --verbose
 
-qiime taxa barplot2 \
+mosh taxa barplot2 \
     --i-table cache:metaphlan_table \
     --i-taxonomy cache:metaphlan_taxonomy \
     --o-visualization metaphlan-barplot.qzv \

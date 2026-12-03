@@ -22,7 +22,7 @@ the [SRA Toolkit](https://github.com/bokulich-lab/q2-fondue#mandatory-configurat
 :::
 ::::
 
-- download the files containing all the accession IDs and corresponding metadata:
+- download the files containing all the accession IDs and corresponding [metadata](https://news.rachis.org/en/latest/glossary/#term-metadata):
     ```{code} bash
     wget -O ids.tsv \
         https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/cocoa/ids.tsv
@@ -31,11 +31,11 @@ the [SRA Toolkit](https://github.com/bokulich-lab/q2-fondue#mandatory-configurat
     wget -O metadata.tsv \
         https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/cocoa/metadata.tsv
     ```
-- create QIIME 2 cache in the current working directory:
+- create an [artifact cache](https://news.rachis.org/en/latest/glossary/#term-artifact-cache) in the current working directory:
     ```{code} bash
     mosh tools cache-create --cache cache
     ```
-- import the file into a QIIME 2 artifact:
+- [import](https://news.rachis.org/en/latest/glossary/#term-import) the file into an [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact):
     ```{code} bash
     mosh tools cache-import \
         --type 'NCBIAccessionIDs' \
@@ -43,11 +43,11 @@ the [SRA Toolkit](https://github.com/bokulich-lab/q2-fondue#mandatory-configurat
         --cache cache \
         --key ids
     ```
-- create the directory to store all the visualizations created during this tutorial:
+- create the directory to store all the [visualizations](https://news.rachis.org/en/latest/glossary/#term-visualization) created during this tutorial:
     ```{code} bash
     mkdir results
     ```
-- run the `get-all` action from the `fondue` plugin:
+- run the `get-all` [action](https://news.rachis.org/en/latest/glossary/#term-action) from the `fondue` plugin:
     :::{hint} With parsl parallelization
     :class: dropdown
     :open: true

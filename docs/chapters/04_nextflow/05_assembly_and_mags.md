@@ -170,7 +170,7 @@ abundance_estimation:
   fetchArtifact: true
 ```
 
-Contig abundance needs assembly and read-to-contig mappings. Dereplicated MAG abundance needs dereplication and read-to-MAG mappings. Mapping quality, query length, and base-quality thresholds affect which alignments contribute to abundance. Use the abundance action's help to choose other supported metrics.
+Contig abundance needs assembly and read-to-contig mappings. Dereplicated MAG abundance needs dereplication and read-to-MAG mappings. Mapping quality, query length, and base-quality thresholds affect which alignments contribute to abundance. Use the abundance [action](https://news.rachis.org/en/latest/glossary/#term-action)'s help to choose other supported metrics.
 
 The dereplication presence/absence table is distinct from abundance estimated by mapping reads. For functional abundance profiles, also enable eggNOG on the relevant targets; see [Profiling](#nf-moshpit-profiling).
 

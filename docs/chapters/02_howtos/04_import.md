@@ -1,13 +1,13 @@
 (data-import)=
 # How to import data from other tools
 The MOSHPIT pipeline allows you to start working directly with the NGS reads, which you can take through various analysis, 
-like contig assembly, binning, and annotation. However, if you have already performed some of these steps outside of QIIME 2, 
-you can import the results into an appropriate QIIME 2 artifact and continue from there. Below you can see some examples and 
+like contig assembly, binning, and annotation. However, if you have already performed some of these steps outside of MOSHPIT, 
+you can [import](https://news.rachis.org/en/latest/glossary/#term-import) the results into an appropriate [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact) and continue from there. Below you can see some examples and 
 use cases where this may be relevant.
 
 ## Working with existing contigs
 In case you already have contigs assembled from your metagenomic data, you can import them into a `SampleData[Contigs]` 
-artifact. This should not differ much from the typical import process (see [here](https://docs.qiime2.org/2024.10/tutorials/importing/) 
+artifact. This should not differ much from the typical import process (see [here](https://docs.qiime2.org/en/stable/how-to-guides/how-to-import/) 
 for more details on importing data), but the command may look like:
 ```bash
 mosh tools cache-import \
@@ -16,8 +16,8 @@ mosh tools cache-import \
     --type "SampleData[Contigs]" \
     --input-path ./<directory with contig FASTA files>
 ```
-Some actions in the MOSHPIT pipeline assume that contig IDs are unique across your entire sample set. If this is not the case, 
-you may use the `qiime assembly rename-contigs` action to rename contigs with unique identifiers:
+Some [actions](https://news.rachis.org/en/latest/glossary/#term-action) in the MOSHPIT pipeline assume that contig IDs are unique across your entire sample set. If this is not the case, 
+you may use the `mosh assembly rename-contigs` action to rename contigs with unique identifiers:
 ```bash
 mosh assembly rename-contigs \
     --i-contigs ./cache:contigs \
@@ -40,7 +40,7 @@ path = 'path/to/your/mag/directory/'
 for file in os.listdir(path):
     os.rename(os.path.join(path, file), os.path.join(path, f'{uuid4()}.fa')))
 ```
-Once you have renamed the MAGs, you can import them into a QIIME 2 artifact:
+Once you have renamed the MAGs, you can import them into an artifact:
 ```bash
 mosh tools cache-import \
     --cache ./cache \
@@ -59,7 +59,7 @@ mosh tools cache-import \
 for dereplicated MAGs. From here, you should be able to continue with the rest of the MOSHPIT pipeline as described in our tutorials.
 
 ## Importing other data
-If you have other data that you would like to import into QIIME 2, you can use the `qiime tools cache-import` command - no 
+If you have other data that you would like to import into MOSHPIT, you can use the `mosh tools cache-import` command - no 
 additional steps should be required. For example, you can import a set of Kraken 2 reports into a `SampleData[Kraken2Report % Properties('reads')]` 
 like this:
 ```bash
@@ -72,7 +72,7 @@ mosh tools cache-import \
 
 ::::{aside}
 ```{note}
-Remember: you can import any existing data into QIIME 2 artifacts, as long as it matches the format required by the respective 
-QIIME 2 semantic type.
+Remember: you can import any existing data into artifacts, as long as it matches the format required by the respective 
+[semantic type](https://news.rachis.org/en/latest/glossary/#term-semantic-type).
 ```
 ::::

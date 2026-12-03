@@ -51,7 +51,7 @@ taxonomic_classification:
     additionalFlags: ""
 ```
 
-Use `"reads,contigs"` to include contigs when assembly is enabled. `a` selects the search mode, `evalue` and `m` affect matching, and `r` selects the reporting rank. Check the installed Kaiju action help before changing the other settings.
+Use `"reads,contigs"` to include contigs when assembly is enabled. `a` selects the search mode, `evalue` and `m` affect matching, and `r` selects the reporting rank. Check the installed Kaiju [action](https://news.rachis.org/en/latest/glossary/#term-action) help before changing the other settings.
 
 Set `databases.kaiju.cache`, `key`, and `databaseType`; all three are required. Set `taxonomic_classification.kaiju.enabledFor: ""` to disable Kaiju explicitly.
 
@@ -102,11 +102,11 @@ humann3:
     additionalFlags: ""
 ```
 
-Configure **ChocoPhlAn, translated-search, and MetaPhlAn** databases. Container runs can use `containerHumann3`; the image must also provide the `sapienns` conversion actions invoked by the workflow. Results include gene families, pathway abundance, reactions, and MetaPhlAn profiles, plus converted QIIME 2 tables/taxonomy where applicable.
+Configure **ChocoPhlAn, translated-search, and MetaPhlAn** databases. Container runs can use `containerHumann3`; the image must also provide the `sapienns` conversion actions invoked by the workflow. Results include gene families, pathway abundance, reactions, and MetaPhlAn profiles, plus converted tables/taxonomy where applicable.
 
 `memory_use` accepts `minimum` or `maximum`; `pathways` selects the pathway system. `conversion.destratify` controls whether gene-family contributions are combined across taxa. Other nucleotide/translated-search thresholds are listed in the workflow template.
 
-The validator currently requires `containerHumann3` or `container` when HUMAnN 3 is enabled, even for conda execution. A supplied image path alone does not make conda tasks run in containers; use the selected runtime consistently and check plugin availability.
+The validator currently requires `containerHumann3` or `container` when HUMAnN 3 is enabled, even for conda execution. A supplied image path alone does not make conda tasks run in containers; use the selected runtime consistently and check [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin) availability.
 
 For scientific interpretation and individual actions, see [early taxonomic composition](#early-taxonomy) and [functional profiling](#functional-profiling).
 

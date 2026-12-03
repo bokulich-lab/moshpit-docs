@@ -29,7 +29,7 @@ mosh annotate build-kraken-db \
 ```
 
 ## Read-based classification
-Let's start with read-based classification. We can use the `classify-kraken2` action 
+Let's start with read-based classification. We can use the `classify-kraken2` [action](https://news.rachis.org/en/latest/glossary/#term-action) 
 to perform the classification and then correct the read counts to account for the 
 genome size and database composition using the `estimate-bracken` action.
 
@@ -91,7 +91,7 @@ mosh taxa barplot \
     --verbose
 ```
 
-Your visualization should look similar to [this one](https://view.qiime2.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/end-to-end/bracken-barplot.qzv).
+Your [visualization](https://news.rachis.org/en/latest/glossary/#term-visualization) should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/end-to-end/bracken-barplot.qzv).
 
 ## MAG-based classification
 It is also possible to classify the MAGs we recovered using Kraken 2. We can use the 
@@ -129,7 +129,7 @@ mosh annotate classify-kraken2 \
 ````
 `````
 
-We got two new artifacts: `FeatureData[Kraken2Report % Properties('mags')]` and 
+We got two new [artifacts](https://news.rachis.org/en/latest/glossary/#term-artifact): `FeatureData[Kraken2Report % Properties('mags')]` and 
 `FeatureData[Kraken2Output % Properties('mags')]`. The first one contains the Kraken 2 
 report: a tree-like representation of all the identified taxa. The second one is a list 
 of all MAGs with their corresponding identified taxa. To convert those into a more 

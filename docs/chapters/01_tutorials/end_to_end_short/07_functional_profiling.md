@@ -13,7 +13,7 @@ reads. Another common question in shotgun metagenomics is what biochemical funct
 present in a sample. For read-based functional profiling we will use 
 [HUMAnN 3](https://doi.org/10.7554/eLife.65088), which maps reads to microbial gene 
 families and reconstructs metabolic pathway abundances. In MOSHPIT, HUMAnN 3 is 
-available through the [q2-humann3](https://github.com/bokulich-lab/q2-humann3) plugin.
+available through the [q2-humann3](https://github.com/bokulich-lab/q2-humann3) [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin).
 
 HUMAnN 3 first performs taxonomic prescreening with MetaPhlAn 3, then searches reads 
 against a nucleotide database (ChocoPhlAn) and a translated protein database (UniRef). 
@@ -26,25 +26,25 @@ below may take a long time to run and require tens of gigabytes of disk space. I
 are working on a laptop, consider running this section on a workstation or HPC cluster.
 ```
 
-We will use the same `reads.qza` artifact generated in the [assembly section](assembly).
+We will use the same `reads.qza` [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact) generated in the [assembly section](assembly).
 
 ```{attention}
-The functionality in this section is not available in the core MOSHPIT distribution.
+The functionality in this section is not available in the core MOSHPIT [distribution](https://news.rachis.org/en/latest/glossary/#term-distribution).
 Instead, it is provided by the separate `q2-humann3` plugin. Installation and usage
-instructions are available from the QIIME 2 Library:
-<https://library.qiime2.org/plugins/bokulich-lab/q2-humann3>.
+instructions are available from the rachis-library:
+<https://library.rachis.org/plugins/bokulich-lab/q2-humann3>.
 ```
 
 ## Database preparation
 Before running HUMAnN 3, we need to download three reference databases. The 
-`q2-humann3` plugin stages each database as a QIIME 2 artifact that can be passed 
-directly to the profiling action.
+`q2-humann3` plugin stages each database as an artifact that can be passed 
+directly to the profiling [action](https://news.rachis.org/en/latest/glossary/#term-action).
 
 First, download the ChocoPhlAn nucleotide database used for mapping reads to microbial 
 gene families:
 
 ```{code} bash
-qiime humann3 download-chocophlan-database \
+mosh humann3 download-chocophlan-database \
     --o-database chocophlan-db.qza \
     --verbose
 ```
@@ -52,7 +52,7 @@ qiime humann3 download-chocophlan-database \
 Next, download a MetaPhlAn 3 database for the taxonomic prescreening step:
 
 ```{code} bash
-qiime humann3 download-metaphlan-database \
+mosh humann3 download-metaphlan-database \
     --p-index latest \
     --p-cpus 4 \
     --o-database metaphlan-db.qza \
@@ -64,7 +64,7 @@ the `uniref90_diamond` build, which provides a good balance between sensitivity 
 resource requirements:
 
 ```{code} bash
-qiime humann3 download-translated-search-database \
+mosh humann3 download-translated-search-database \
     --p-build uniref90_diamond \
     --o-database uniref-db.qza \
     --verbose
@@ -72,7 +72,7 @@ qiime humann3 download-translated-search-database \
 
 ## Run HUMAnN 3
 With the databases in place, we can profile the tutorial reads using the `run-humann` 
-pipeline action. This action runs HUMAnN 3 on every sample in the input artifact and 
+[pipeline](https://news.rachis.org/en/latest/glossary/#term-pipeline) action. This action runs HUMAnN 3 on every sample in the input artifact and 
 returns merged tables of gene families, pathways, MetaPhlAn profiles, and reactions.
 
 `````{tab-set}
@@ -81,7 +81,7 @@ You can speed up profiling by taking advantage of parsl parallelization support.
 use the same config as for genome assembly.
 
 ```{code} bash
-qiime humann3 run-humann \
+mosh humann3 run-humann \
     --i-reads reads.qza \
     --i-nucleotide-database chocophlan-db.qza \
     --i-translated-search-database uniref-db.qza \
@@ -99,7 +99,7 @@ qiime humann3 run-humann \
 
 ````{tab-item} Without parallelization
 ```{code} bash
-qiime humann3 run-humann \
+mosh humann3 run-humann \
     --i-reads reads.qza \
     --i-nucleotide-database chocophlan-db.qza \
     --i-translated-search-database uniref-db.qza \
@@ -130,11 +130,11 @@ the functional profiling workflow. Comparing the two can be a useful sanity chec
 though the tools use different reference databases and classification strategies.
 
 To plot species-level abundances, convert the merged MetaPhlAn profile into standard 
-QIIME 2 feature table and taxonomy artifacts using the `metaphlan-taxon` action from 
+feature table and taxonomy artifacts using the `metaphlan-taxon` action from 
 the `q2-sapienns` plugin:
 
 ```{code} bash
-qiime sapienns metaphlan-taxon \
+mosh sapienns metaphlan-taxon \
     --i-stratified-table humann-metaphlan-profile.qza \
     --p-level 7 \
     --o-table metaphlan-table.qza \
@@ -149,7 +149,7 @@ We can then visualize the results with the familiar `barplot2` action and compar
 with the Bracken barplot from the taxonomic classification section:
 
 ```{code} bash
-qiime taxa barplot2 \
+mosh taxa barplot2 \
     --i-table metaphlan-table.qza \
     --i-taxonomy metaphlan-taxonomy.qza \
     --o-visualization metaphlan-barplot.qzv \
@@ -160,11 +160,11 @@ qiime taxa barplot2 \
 HUMAnN pathway tables are stratified by default, meaning that the same pathway can 
 appear multiple times with taxonomic suffixes. For an overview plot across samples, it 
 is often easier to work with a destratified table. We can convert the pathway 
-abundances into standard QIIME 2 feature table and taxonomy artifacts using the 
+abundances into standard feature table and taxonomy artifacts using the 
 `humann-pathway` action from the `q2-sapienns` plugin:
 
 ```{code} bash
-qiime sapienns humann-pathway \
+mosh sapienns humann-pathway \
     --i-pathway-table humann-path-abundance.qza \
     --p-destratify \
     --o-table humann-pathways-table.qza \
@@ -176,7 +176,7 @@ We can then visualize the most abundant pathways using the familiar `barplot` ac
 (you may need to switch back to the MOSHPIT conda environment):
 
 ```{code} bash
-qiime taxa barplot \
+mosh taxa barplot \
     --i-table humann-pathways-table.qza \
     --i-taxonomy humann-pathways-taxonomy.qza \
     --o-visualization humann-pathways-barplot.qzv \
@@ -188,7 +188,7 @@ If you are interested in the functional potential at the level of individual gen
 families rather than pathways, you can convert the gene-family table in the same way:
 
 ```{code} bash
-qiime sapienns humann-genefamily \
+mosh sapienns humann-genefamily \
     --i-genefamily-table humann-gene-families.qza \
     --p-destratify \
     --o-table humann-genefamilies-table.qza \

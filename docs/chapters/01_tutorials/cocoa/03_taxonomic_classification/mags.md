@@ -6,7 +6,7 @@ authors:
 # Taxonomic classification of MAGs
 Kraken 2 can also be used to taxonomically classify metagenome-assembled genomes (MAGs). In this tutorial we use this
 tool to classify a subset of dereplicated MAGs but the same approach can be used for the entire set of MAGs contained in 
-the `SampleData[MAGs]` or `SampleData[Contigs]` artifacts.
+the `SampleData[MAGs]` or `SampleData[Contigs]` [artifacts](https://news.rachis.org/en/latest/glossary/#term-artifact).
 ```{code} bash
 mosh annotate classify-kraken2 \
     --i-seqs cache:mags_derep_50 \

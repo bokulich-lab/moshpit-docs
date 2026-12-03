@@ -6,11 +6,11 @@ Configure **one input method per run**. The workflow chooses the first configure
 | Priority | Input | Required settings | File format |
 | --- | --- | --- | --- |
 | 1 | FASTQ files | `inputReadsManifest` | CSV with `id,forward` for single-end reads or `id,forward,reverse` for paired-end reads |
-| 2 | QIIME 2 cached reads | `inputReads`, `inputReadsCache`, `metadata` | Cache key and directory; metadata TSV with an `id` column |
+| 2 | Cached reads | `inputReads`, `inputReadsCache`, `metadata` | Cache key and directory; metadata TSV with an `id` column |
 | 3 | SRA data | `fondueAccessionIds`, `email` | TSV with an `id` column |
 | 4 | MASON simulation | `read_simulation.samples` | **CSV** with the five columns below |
 
-The workflow does not take a reads `.qza` path directly. Store an artifact in a QIIME 2 cache for the cache route, or provide FASTQ files through a manifest.
+The workflow does not take a reads `.qza` path directly. Store an [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact) in an [artifact cache](https://news.rachis.org/en/latest/glossary/#term-artifact-cache) for the cache route, or provide FASTQ files through a manifest.
 
 ## FASTQ manifest
 
@@ -34,9 +34,9 @@ Sample2,/data/Sample2.fastq.gz
 inputReadsManifest: /data/manifest.csv
 ```
 
-Use unique sample IDs and accessible absolute paths. Choose simple IDs without whitespace or shell punctuation; sample IDs become directory names and cache-key suffixes. The workflow imports each sample into its own QIIME 2 cache.
+Use unique sample IDs and accessible absolute paths. Choose simple IDs without whitespace or shell punctuation; sample IDs become directory names and cache-key suffixes. The workflow [imports](https://news.rachis.org/en/latest/glossary/#term-import) each sample into its own artifact cache.
 
-## Existing reads in a QIIME 2 cache
+## Existing reads in an artifact cache
 
 Set the **cache directory** and the **key name within it** separately:
 
@@ -47,7 +47,7 @@ inputReads: study_reads
 metadata: /data/samples.tsv
 ```
 
-The cached artifact should contain demultiplexed reads with the sample IDs you want to analyze. Inspect it with `qiime tools cache-status --cache /data/reads-cache`. To store an existing `.qza`, follow [the artifact-cache guide](#artifact-cache).
+The cached artifact should contain demultiplexed reads with the sample IDs you want to analyze. Inspect it with `mosh tools cache-status --cache /data/reads-cache`. To store an existing `.qza`, follow [the artifact-cache guide](#artifact-cache).
 
 ## SRA accessions with q2-fondue
 
@@ -89,7 +89,7 @@ Sim2,lognormal,10000,150,/data/reference-genomes.qza
 | `profile` | Abundance profile: `uniform`, `lognormal`, or `exponential` |
 | `readCount` | Positive integer number of reads requested for the sample |
 | `readLength` | Positive integer read length |
-| `genomesPath` | Accessible QIIME 2 reference-genome artifact of type `GenomeData[DNASequence]` |
+| `genomesPath` | Accessible reference-genome artifact of type `GenomeData[DNASequence]` |
 
 ```yaml
 inputReadsManifest: null

@@ -1,11 +1,11 @@
 (nf-moshpit-quick-start)=
 # Quick start
 
-This first run imports **paired-end FASTQ files**, processes them with fastp, and produces QC reports. Assembly and database-dependent analyses are disabled so you can check your inputs and runtime first. Use a small representative sample before scaling up.
+This first run [imports](https://news.rachis.org/en/latest/glossary/#term-import) **paired-end FASTQ files**, processes them with fastp, and produces QC reports. Assembly and database-dependent analyses are disabled so you can check your inputs and runtime first. Use a small representative sample before scaling up.
 
 ## 1. Prepare the software
 
-Install Nextflow in a fresh conda environment (for example, `conda create -n nf -c conda-forge nextflow`, then `conda activate nf`), or follow the [official Nextflow installation instructions](https://docs.seqera.io/nextflow/). Also prepare a [MOSHPIT 2026.10 environment](https://library.qiime2.org/quickstart/moshpit). This example uses conda; [Execution](#nf-moshpit-execution) gives Docker, Singularity, and Slurm alternatives.
+Install Nextflow in a fresh conda environment (for example, `conda create -n nf -c conda-forge nextflow`, then `conda activate nf`), or follow the [official Nextflow installation instructions](https://docs.seqera.io/nextflow/). Also prepare a [MOSHPIT 2026.10 environment](https://library.rachis.org/quickstart/moshpit). This example uses conda; [Execution](#nf-moshpit-execution) gives Docker, Singularity, and Slurm alternatives.
 
 ```bash
 nextflow -version
@@ -23,7 +23,7 @@ id,forward,reverse
 Sample1,/absolute/path/Sample1_R1.fastq.gz,/absolute/path/Sample1_R2.fastq.gz
 ```
 
-Download the [example manifest](../../_static/nf-moshpit/manifest.csv) if useful. This workflow manifest differs from the QIIME 2 import manifest: its column names are exactly `id`, `forward`, and `reverse`.
+Download the [example manifest](../../_static/nf-moshpit/manifest.csv) if useful. This workflow manifest differs from the import manifest: its column names are exactly `id`, `forward`, and `reverse`.
 
 ## 3. Create `params.yml`
 
@@ -105,17 +105,17 @@ With the paths above, look for:
 
 | Result | Location |
 | --- | --- |
-| Combined QIIME 2 QC report | `/absolute/path/FirstRun/results/FirstRun-report.qzv` |
+| Combined QC report | `/absolute/path/FirstRun/results/FirstRun-report.qzv` |
 | MultiQC HTML report | `/absolute/path/FirstRun/results/multiqc/multiqc_report.html` |
 | Nextflow report, timeline, and trace; sample/read-count summaries | `/absolute/path/FirstRun/pipeline_info/` |
 | Processed reads for Sample1 | Cache `/absolute/path/FirstRun/caches/Sample1`, key `FirstRun_reads_fastp_Sample1` |
 
-Activate MOSHPIT to open the QIIME 2 report:
+Activate MOSHPIT to open the report:
 
 ```bash
-qiime tools view /absolute/path/FirstRun/results/FirstRun-report.qzv
+mosh tools view /absolute/path/FirstRun/results/FirstRun-report.qzv
 ```
 
-Inspect read retention and fastp quality metrics before adding analyses. A successful run can still exclude samples whose reads were all removed during QC. [Results and resuming](#nf-moshpit-results) explains how to inspect caches and save artifacts.
+Inspect read retention and fastp quality metrics before adding analyses. A successful run can still exclude samples whose reads were all removed during QC. [Results and resuming](#nf-moshpit-results) explains how to inspect caches and save [artifacts](https://news.rachis.org/en/latest/glossary/#term-artifact).
 
 **Next:** choose your [analysis steps](#nf-moshpit-configuration). For another source of reads, go to [Inputs](#nf-moshpit-inputs).

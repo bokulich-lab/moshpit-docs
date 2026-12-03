@@ -6,8 +6,8 @@ authors:
 ---
 # Whole metagenome analysis with MOSHPIT
 
-Welcome! 👋 __MOSHPIT__ (**MO**dular **SH**otgun metagenome **P**ipelines with **I**ntegrated provenance **T**racking) is a toolkit of plugins for whole 
-metagenome assembly, annotation, and analysis built on the microbiome multi-omics data science framework [QIIME 2](https://qiime2.org/). 
+Welcome! 👋 __MOSHPIT__ (**MO**dular **SH**otgun metagenome **P**ipelines with **I**ntegrated provenance **T**racking) is a toolkit of [plugins](https://news.rachis.org/en/latest/glossary/#term-plugin) for whole 
+metagenome assembly, annotation, and analysis built on the [`rachis`](https://rachis.org) data science framework. 
 MOSHPIT enables flexible, modular, fully reproducible workflows for read-based or assembly-based analysis of 
 metagenome data.
 
@@ -19,13 +19,13 @@ width: 100%
 Schematic of current analysis workflows available in MOSHPIT.
 ```
 
-The following main plugins comprise the core of the MOSHPIT toolkit and are included in the [MOSHPIT distribution](https://library.qiime2.org/quickstart/moshpit):
+The following main plugins comprise the core of the MOSHPIT toolkit and are included in the [MOSHPIT distribution](https://library.rachis.org/quickstart/moshpit):
 ::::{grid} 1 1 2 3
 
 :::{card}
 :header: **q2-assembly**
 :link: https://github.com/bokulich-lab/q2-assembly
-This plugin contains actions for (meta)genome assembly and quality control, genome indexing and read mapping.
+This plugin contains [actions](https://news.rachis.org/en/latest/glossary/#term-action) for (meta)genome assembly and quality control, genome indexing and read mapping.
 :::
 
 :::{card}
@@ -77,12 +77,12 @@ Not sure where to begin? The **How-to Guides** section is organized into two sub
 - [Dereplicate MAGs and estimate abundance](dereplicate-and-abundance) — cluster redundant MAGs across samples and compute RPKM/TPM
 - [Profile functional potential](functional-profiling) — read-based (HUMAnN 3) and MAG-based (EggNOG) functional annotation
 
-**Using MOSHPIT** — setting up and operating the toolkit: install MOSHPIT, configure parsl parallelization, use the [artifact cache](artifact-cache), fetch data from SRA, import and export artifacts.
+**Using MOSHPIT** — setting up and operating the toolkit: install MOSHPIT, configure parsl parallelization, use the [artifact cache](artifact-cache), fetch data from SRA, [import](https://news.rachis.org/en/latest/glossary/#term-import) and [export](https://news.rachis.org/en/latest/glossary/#term-export) artifacts.
 
 The full **Tutorials** walk through complete analyses on real and simulated datasets: the [End-to-end MAG reconstruction tutorial](assembly) is the best starting point if you are new to MOSHPIT.
 
 ---
-You may also want to check out these other QIIME 2 plugins for antimicrobial resistance gene ({term}`ARG`) detection and viromics applications. These plugins are not covered in this tutorial. They have their own installation instructions and tutorials (see the wiki page on the respective GitHub repositories). You can use these plugins with some of the artifacts produced by q2-assembly, q2-mag, and q2-annotate:
+You may also want to check out these other plugins for antimicrobial resistance gene ({term}`ARG`) detection and viromics applications. These plugins are not covered in this tutorial. They have their own installation instructions and tutorials (see the wiki page on the respective GitHub repositories). You can use these plugins with some of the artifacts produced by q2-assembly, q2-mag, and q2-annotate:
 
 ::::{grid} 1 1 2 3
 

@@ -10,7 +10,7 @@ Looking for a concise recipe you can adapt to your own data? See [How to assembl
 :::
 
 The first step in recovering metagenome-assembled genomes (MAGs) is genome assembly itself. There are many genome 
-assemblers available, two of which you can use through our MOSHPIT plugin - here, we will use [MEGAHIT](https://doi.org/10.1093/bioinformatics/btv033). 
+assemblers available, two of which you can use through our MOSHPIT [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin) - here, we will use [MEGAHIT](https://doi.org/10.1093/bioinformatics/btv033). 
 MEGAHIT takes short DNA sequencing reads, constructs a simplified [De Bruijn graph](https://en.wikipedia.org/wiki/De_Bruijn_graph), and generates longer contiguous 
 sequences called {term}`contig`s, providing valuable genetic information for the next steps of our analysis.
 
@@ -39,7 +39,7 @@ class = "LocalProvider"
 max_blocks = 2
 ```
 
-You can then run the action in the following way:
+You can then run the [action](https://news.rachis.org/en/latest/glossary/#term-action) in the following way:
 ```{code} bash
 mosh assembly assemble-megahit \
     --i-reads reads.qza \
@@ -92,7 +92,7 @@ mosh assembly evaluate-quast \
     --verbose
 ```
 
-Your visualization should look similar to [this one](https://view.qiime2.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/end-to-end/contigs-qc-quast.qzv).
+Your [visualization](https://news.rachis.org/en/latest/glossary/#term-visualization) should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/end-to-end/contigs-qc-quast.qzv).
 
 There are many things to look at here! Don't worry, it is not our goal to try to understand all of that information, 
 though. Let's focus on the metrics we mentioned above - you will find them on the "QC report" tab, in the colorful table 
@@ -115,7 +115,7 @@ mosh assembly evaluate-contigs \
     --verbose
 ```
 
-Your visualization should look similar to [this one](https://view.qiime2.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/end-to-end/contigs-qc.qzv).
+Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/end-to-end/contigs-qc.qzv).
 
 :::
 

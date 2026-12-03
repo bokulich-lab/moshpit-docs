@@ -24,7 +24,7 @@ and the [CARD k-mer paper](https://www.biorxiv.org/content/10.1101/2025.09.15.67
 tutorial we use the 15-mer database because it is faster and requires less memory.
 
 ## Metagenomic reads
-To analyse AMR annotations from metagenomic reads we can use the action 
+To analyse AMR annotations from metagenomic reads we can use the [action](https://news.rachis.org/en/latest/glossary/#term-action) 
 `kmer-query-reads-card`.
 
 `````{tab-set}
@@ -33,7 +33,7 @@ You can speed up this action by taking advantage of parsl parallelization suppor
 We will use the same config as for analyzing reads with q2-rgi.
 
 ```{code} bash
-qiime rgi kmer-query-reads-card \
+mosh rgi kmer-query-reads-card \
     --i-amr-annotations rgi_allele_annotations_reads.qza \
     --i-card-db card_db.qza \
     --i-kmer-db 15mer_db.qza \
@@ -46,7 +46,7 @@ qiime rgi kmer-query-reads-card \
 ````
 ````{tab-item} Without parsl parallelization
 ```{code} bash
-qiime rgi kmer-query-reads-card \
+mosh rgi kmer-query-reads-card \
     --i-amr-annotations rgi_allele_annotations_reads.qza \
     --i-card-db card_db.qza \
     --i-kmer-db 15mer_db.qza \
@@ -59,15 +59,15 @@ qiime rgi kmer-query-reads-card \
 `````
 ### Tabulate results
 
-Now we can tabulate the results with the `tabulate` visualizer.
+Now we can tabulate the results with the `tabulate` [visualizer](https://news.rachis.org/en/latest/glossary/#term-visualizer).
 
 ```{code} bash
-qiime metadata tabulate \
+mosh metadata tabulate \
   --m-input-file reads_gene_kmer_analysis.qza \
   --o-visualization reads_gene_kmer_analysis_tabulated.qzv
 ```
 
-Your visualization should look similar to [this one](https://view.qiime2.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/reads_gene_kmer_analysis_tabulated.qzv).
+Your [visualization](https://news.rachis.org/en/latest/glossary/#term-visualization) should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/reads_gene_kmer_analysis_tabulated.qzv).
 
 ## MAGs
 
@@ -79,7 +79,7 @@ You can speed up this action by taking advantage of parsl parallelization suppor
 We will use the same config as for analyzing reads with q2-rgi.
 
 ```{code} bash
-qiime rgi kmer-query-mags-card \
+mosh rgi kmer-query-mags-card \
     --i-amr-annotations rgi_annotations_mags.qza \
     --i-card-db card_db.qza \
     --i-kmer-db 15mer_db.qza \
@@ -92,7 +92,7 @@ qiime rgi kmer-query-mags-card \
 ````{tab-item} Without parsl parallelization
 
 ```{code} bash
-qiime rgi kmer-query-mags-card \
+mosh rgi kmer-query-mags-card \
     --i-amr-annotations rgi_annotations_mags.qza \
     --i-card-db card_db.qza \
     --i-kmer-db 15mer_db.qza \
@@ -107,12 +107,12 @@ qiime rgi kmer-query-mags-card \
 Now we can again tabulate the results with the `tabulate` visualizer.
 
 ```{code} bash
-qiime metadata tabulate \
+mosh metadata tabulate \
   --m-input-file mags_kmer_analysis.qza \
   --o-visualization mags_kmer_analysis_tabulated.qzv
 ```
 
-Your visualization should look similar to [this one](https://view.qiime2.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/mags_kmer_analysis_tabulated.qzv).
+Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/mags_kmer_analysis_tabulated.qzv).
 
 ## Build a custom k-mer database
 
@@ -126,7 +126,7 @@ benchmarks released by the developers of RGI please check the
 The action `kmer-build-card` can be used to build a custom k-mer database.
 
 ```{code} bash
-qiime rgi kmer-build-card \
+mosh rgi kmer-build-card \
     --i-card-db card_db.qza \
     --p-kmer-size 80 \
     --o-kmer-db 80mer_db.qza \

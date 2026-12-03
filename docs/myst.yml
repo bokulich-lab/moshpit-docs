@@ -10,9 +10,9 @@ project:
              "antimicrobial resistance", "AMR"]
   # github:
   references:
-    q2doc-api-target: https://develop.qiime2.org/en/stable/
-    q2doc-usage-target: https://use.qiime2.org/en/stable/
-    q2doc-library-target: https://library.qiime2.org
+    q2doc-api-target: https://develop.rachis.org/en/stable/
+    q2doc-usage-target: https://use.rachis.org/en/stable/
+    q2doc-library-target: https://library.rachis.org
 
   plugins:
     - type: executable

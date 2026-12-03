@@ -1,22 +1,22 @@
 (nf-moshpit-databases)=
 # Reference databases
 
-You only need databases for the methods you enable. The [read-QC quick start](#nf-moshpit-quick-start) needs none. For most database settings, supply both a **QIIME 2 cache directory** and a **key in that cache**; a raw database directory or `.qza` filename is not interchangeable with a cache key.
+You only need databases for the methods you enable. The [read-QC quick start](#nf-moshpit-quick-start) needs none. For most database settings, supply both an **[artifact cache](https://news.rachis.org/en/latest/glossary/#term-artifact-cache) directory** and a **key in that cache**; a raw database directory or `.qza` filename is not interchangeable with a cache key.
 
 ## Prepare a shared database cache
 
 Use a persistent location accessible to all compute jobs. In an activated MOSHPIT environment:
 
 ```bash
-qiime tools cache-create --cache /data/reference-cache
-qiime tools cache-store \
+mosh tools cache-create --cache /data/reference-cache
+mosh tools cache-store \
   --cache /data/reference-cache \
   --artifact-path /data/kraken2-db.qza \
   --key kraken2_db
-qiime tools cache-status --cache /data/reference-cache
+mosh tools cache-status --cache /data/reference-cache
 ```
 
-Only run `cache-create` when creating a new cache. Store artifacts with the semantic type required by the consuming action. See [Using the artifact cache](#artifact-cache) for further cache operations.
+Only run `cache-create` when creating a new cache. Store [artifacts](https://news.rachis.org/en/latest/glossary/#term-artifact) with the [semantic type](https://news.rachis.org/en/latest/glossary/#term-semantic-type) required by the consuming [action](https://news.rachis.org/en/latest/glossary/#term-action). See [Using the artifact cache](#artifact-cache) for further cache operations.
 
 For Kraken 2 plus Bracken, an example parameter section is:
 

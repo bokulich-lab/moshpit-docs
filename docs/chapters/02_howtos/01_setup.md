@@ -1,7 +1,7 @@
 (setup)=
 # How to install MOSHPIT
-MOSHPIT is available as a QIIME 2 distribution. You can find detailed installation instructions 
-on the [QIIME 2 Library](https://library.qiime2.org/quickstart/moshpit) page. 
+MOSHPIT is available as a [`rachis`](https://rachis.org) [distribution](https://news.rachis.org/en/latest/glossary/#term-distribution). You can find detailed installation instructions 
+on the [rachis-library](https://library.rachis.org/quickstart/moshpit) page. 
 
 ## Quick start
 ```{attention}
@@ -32,7 +32,7 @@ Verify things are working by running:
 docker run \
   -v $(pwd):/data \
   -it quay.io/qiime2/moshpit:2026.7 \
-  qiime info
+  mosh info
 ```
 ````
 `````
@@ -41,7 +41,7 @@ docker run \
 ```{attention}
 This version is provided without any guarantee on the new features - these are under active development so 
 some bugs are possible. If you uncover any unexpected behaviour, feel free to report in on our GitHub issue 
-tracker of the respective plugin repository. 
+tracker of the respective [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin) repository. 
 ```
 
 ````{note} Linux (Ubuntu)

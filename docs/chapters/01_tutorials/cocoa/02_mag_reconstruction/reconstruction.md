@@ -17,7 +17,7 @@ memory resources before running these commands.
 
 ## Assemble contigs with MEGAHIT
 The first step in recovering MAGs is genome assembly itself. There are many genome assemblers available, two of which 
-you can use through the q2-assembly plugin - here, we will use MEGAHIT. MEGAHIT takes short DNA sequencing reads, 
+you can use through the q2-assembly [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin) - here, we will use MEGAHIT. MEGAHIT takes short DNA sequencing reads, 
 constructs a simplified [De Bruijn graph](https://en.wikipedia.org/wiki/De_Bruijn_graph), and generates longer contiguous 
 sequences called contigs, providing valuable genetic information for the next steps of our analysis.
 
@@ -29,7 +29,7 @@ sequences called contigs, providing valuable genetic information for the next st
 :class: dropdown
 :open: true
 You can speed up the assembly by taking advantage of the parsl parallelization support 
-(see [here](#parsl) to learn more). The config could look like this (to run the action 
+(see [here](#parsl) to learn more). The config could look like this (to run the [action](https://news.rachis.org/en/latest/glossary/#term-action) 
 on an HPC):
 
 ```{code} bash
@@ -97,7 +97,7 @@ mosh assembly evaluate-contigs \
     --o-visualization results/contigs.qzv \
     --verbose
 ```
-Your visualization should look similar to [this one](https://polybox.ethz.ch/index.php/s/dqx5i4prCZNYYEE/download). Due to its size you will need to download it and open using [QIIME 2 View](https://view.qiime2.org).
+Your [visualization](https://news.rachis.org/en/latest/glossary/#term-visualization) should look similar to [this one](https://polybox.ethz.ch/index.php/s/dqx5i4prCZNYYEE/download). Due to its size you will need to download it and open using [rachis-view](https://view.rachis.org).
 
 ### QC using QUAST
 More a more comprehensive assessment you can use QUAST through the `evaluate-quast` action from q2-assembly.
@@ -114,7 +114,7 @@ mosh assembly evaluate-quast \
     --o-visualization results/contigs-quast.qzv \
     --verbose
 ```
-Your visualization should look similar to [this one](https://polybox.ethz.ch/index.php/s/ZePWwrYgtgxmYyF/download). Due to its size you will need to download it and open using [QIIME 2 View](https://view.qiime2.org).
+Your visualization should look similar to [this one](https://polybox.ethz.ch/index.php/s/ZePWwrYgtgxmYyF/download). Due to its size you will need to download it and open using [rachis-view](https://view.rachis.org).
 
 ## Index contigs
 In this step, we generate an index for the assembled contigs. This index is required for mapping reads to the contigs 
@@ -240,7 +240,7 @@ mosh mag bin-contigs-metabat \
     --o-unbinned-contigs cache:unbinned_contigs \
     --verbose
 ```
-This step generated several artifacts:
+This step generated several [artifacts](https://news.rachis.org/en/latest/glossary/#term-artifact):
 
 - `mags`: these are our actual MAGS, per sample.
 - `contig_map`: this is a mapping between MAG IDs and IDs of contigs that belong to a given MAG.
@@ -325,7 +325,7 @@ mosh mag evaluate-busco \
 The `--p-lineage-dataset bacteria_odb12` parameter specifies the particular lineage dataset to use, in this case, 
 the bacteria_odb12 dataset. This is a standard database for bacterial genomes.
 
-Your visualization should look similar to [this one](https://view.qiime2.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/cocoa/mags.qzv).
+Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/cocoa/mags.qzv).
 
 ## Filter MAGs
 This step filters MAGs based on completeness. In this example, we filter out any MAGs with completeness below 50%. 

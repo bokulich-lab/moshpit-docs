@@ -1,9 +1,9 @@
 (nf-moshpit)=
 # nf-moshpit: the Nextflow workflow
 
-[nf-moshpit](https://github.com/bokulich-lab/nf-moshpit) runs MOSHPIT actions as a Nextflow workflow. Give it reads, choose the analysis steps, and run the same configuration locally or on a Slurm cluster. Nextflow schedules the jobs; Rachis artifacts retain the provenance of each analysis.
+[nf-moshpit](https://github.com/bokulich-lab/nf-moshpit) runs MOSHPIT [actions](https://news.rachis.org/en/latest/glossary/#term-action) as a Nextflow workflow. Give it reads, choose the analysis steps, and run the same configuration locally or on a Slurm cluster. Nextflow schedules the jobs; [`rachis`](https://rachis.org) [artifacts](https://news.rachis.org/en/latest/glossary/#term-artifact) retain the provenance of each analysis.
 
-**Start here:** follow the [quick start](#nf-moshpit-quick-start) to import paired-end FASTQ files, process them with fastp, and inspect the reports. It needs no reference databases. Add profiling or MAG reconstruction after this first run succeeds.
+**Start here:** follow the [quick start](#nf-moshpit-quick-start) to [import](https://news.rachis.org/en/latest/glossary/#term-import) paired-end FASTQ files, process them with fastp, and inspect the reports. It needs no reference databases. Add profiling or MAG reconstruction after this first run succeeds.
 
 ## Find the guide you need
 
