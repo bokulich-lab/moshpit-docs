@@ -6,7 +6,7 @@ authors:
 # Early glimpse of taxonomic composition
 
 ::::{tip} Goal
-Produce a taxonomic barplot visualization of community composition as early as possible in your analysis—before spending resources on binning or dereplication.
+Produce a taxonomic barplot [visualization](https://news.rachis.org/en/latest/glossary/#term-visualization) of community composition as early as possible in your analysis—before spending resources on binning or dereplication.
 ::::
 
 Three approaches are available depending on your data:
@@ -33,7 +33,7 @@ Three approaches are available depending on your data:
   - Genome-resolved taxonomy with abundance estimates
 ```
 
-Path A is the fastest and requires the least prior processing. Path B links taxonomy to assembled sequence data (useful for validating assembly or prioritizing contigs for downstream analysis) and covers actions not demonstrated in any existing tutorial. Path C is the most accurate but requires the full assembly and binning pipeline. The [end-to-end tutorial](taxonomic-classification) covers paths A and C in detail; this guide focuses on helping you choose and completes the documentation for path B.
+Path A is the fastest and requires the least prior processing. Path B links taxonomy to assembled sequence data (useful for validating assembly or prioritizing contigs for downstream analysis) and covers [actions](https://news.rachis.org/en/latest/glossary/#term-action) not demonstrated in any existing tutorial. Path C is the most accurate but requires the full assembly and binning pipeline. The [end-to-end tutorial](taxonomic-classification) covers paths A and C in detail; this guide focuses on helping you choose and completes the documentation for path B.
 
 ::::{note} Prerequisites
 A Kraken 2 database (see [below](#prerequisites-for-all-paths)). Path A also needs quality-filtered reads; Path B additionally needs assembled contigs; Path C requires dereplicated MAGs from the full [binning workflow](bin-mags).

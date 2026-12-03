@@ -42,11 +42,11 @@ read_qc:
     additionalFlags: ""
 ```
 
-`additionalFlags` must use the action's options, rather than assuming that raw fastp command-line flags are accepted. Check `mosh fastp process-seqs --help` in your runtime. Samples with no reads left after fastp can be excluded while other samples continue; inspect sample counts as well as the final execution status.
+`additionalFlags` must use the [action](https://news.rachis.org/en/latest/glossary/#term-action)'s options, rather than assuming that raw fastp command-line flags are accepted. Check `mosh fastp process-seqs --help` in your runtime. Samples with no reads left after fastp can be excluded while other samples continue; inspect sample counts as well as the final execution status.
 
 ## Host removal
 
-To use an existing cached host-reference artifact:
+To use an existing cached host-reference [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact):
 
 ```yaml
 host_removal:
@@ -60,7 +60,7 @@ databases:
     key: host_reference
 ```
 
-The workflow uses `quality-control filter-reads` when that cache entry exists. Check that the entry has the semantic type expected by that action in your runtime. `mode`, `sensitivity`, and the reference gap penalties configure the alignment behavior.
+The workflow uses `quality-control filter-reads` when that cache entry exists. Check that the entry has the [semantic type](https://news.rachis.org/en/latest/glossary/#term-semantic-type) expected by that action in your runtime. `mode`, `sensitivity`, and the reference gap penalties configure the alignment behavior.
 
 With `human: true` and no existing entry, the workflow calls `annotate filter-reads-pangenome` and writes a `human_reference_index` entry. This fallback needs internet access and writable database storage. To reuse the generated entry later, set the key to `human_reference_index`. For a non-human host, prepare the reference beforehand and use `human: false`.
 

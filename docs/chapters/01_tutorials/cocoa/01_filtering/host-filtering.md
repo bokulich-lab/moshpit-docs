@@ -4,7 +4,7 @@ authors:
 ---
 (host-filtering)=
 # Host read removal
-There are a few different options to perform host read removal in MOSHPIT: a more generic one using the `filter-reads` action
+There are a few different options to perform host read removal in MOSHPIT: a more generic one using the `filter-reads` [action](https://news.rachis.org/en/latest/glossary/#term-action)
 and a more specific one using the `filter-reads-pangenome` action. Below you can learn how to use both of them. In this tutorial we will 
 use the `filter-reads-pangenome` action to remove human reads from the dataset.
 
@@ -15,9 +15,9 @@ For example, let's assume you are generating microbial sequence data from the ra
 
 ## Removal of contaminating reads
 Removal of contaminating reads can generally be done by mapping the reads to a reference database and filtering out the reads
-that map to it. In MOSHPIT this can be done by using the `filter-reads` action from the `quality-control` plugin. Before filtering
+that map to it. In MOSHPIT this can be done by using the `filter-reads` action from the `quality-control` [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin). Before filtering
 we need to construct the index of the reference database that will be used by Bowtie 2:
-- start with the FASTA files containing the reference sequences - we will import them into an artifact:
+- start with the FASTA files containing the reference sequences - we will [import](https://news.rachis.org/en/latest/glossary/#term-import) them into an [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact):
 ```{code} bash
 mosh tools cache-import \
     --cache cache \

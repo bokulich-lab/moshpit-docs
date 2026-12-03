@@ -2,7 +2,7 @@
 # How to import data from other tools
 The MOSHPIT pipeline allows you to start working directly with the NGS reads, which you can take through various analysis, 
 like contig assembly, binning, and annotation. However, if you have already performed some of these steps outside of MOSHPIT, 
-you can import the results into an appropriate artifact and continue from there. Below you can see some examples and 
+you can [import](https://news.rachis.org/en/latest/glossary/#term-import) the results into an appropriate [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact) and continue from there. Below you can see some examples and 
 use cases where this may be relevant.
 
 ## Working with existing contigs
@@ -16,7 +16,7 @@ mosh tools cache-import \
     --type "SampleData[Contigs]" \
     --input-path ./<directory with contig FASTA files>
 ```
-Some actions in the MOSHPIT pipeline assume that contig IDs are unique across your entire sample set. If this is not the case, 
+Some [actions](https://news.rachis.org/en/latest/glossary/#term-action) in the MOSHPIT pipeline assume that contig IDs are unique across your entire sample set. If this is not the case, 
 you may use the `mosh assembly rename-contigs` action to rename contigs with unique identifiers:
 ```bash
 mosh assembly rename-contigs \
@@ -73,6 +73,6 @@ mosh tools cache-import \
 ::::{aside}
 ```{note}
 Remember: you can import any existing data into artifacts, as long as it matches the format required by the respective 
-semantic type.
+[semantic type](https://news.rachis.org/en/latest/glossary/#term-semantic-type).
 ```
 ::::

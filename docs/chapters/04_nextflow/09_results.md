@@ -1,7 +1,7 @@
 (nf-moshpit-results)=
 # Results, caches, and resuming
 
-Start by opening the QC reports and checking how many samples and reads were retained. Then inspect the artifacts for the analyses you enabled. The workflow stores data in artifact caches and publishes selected `.qza`/`.qzv` files.
+Start by opening the QC reports and checking how many samples and reads were retained. Then inspect the [artifacts](https://news.rachis.org/en/latest/glossary/#term-artifact) for the analyses you enabled. The workflow stores data in [artifact caches](https://news.rachis.org/en/latest/glossary/#term-artifact-cache) and publishes selected `.qza`/`.qzv` files.
 
 ## Where results go
 
@@ -44,7 +44,7 @@ These derived locations are configured in `nextflow.config`. Confirm the resolve
 | `pipeline_info/<runId>_sample_report_mqc.json` | Sample-count summaries used by MultiQC |
 | `pipeline_info/<runId>_read_counts_mqc.json` | Per-sample counts and retention relative to the input |
 
-View a visualization in an activated MOSHPIT environment:
+View a [visualization](https://news.rachis.org/en/latest/glossary/#term-visualization) in an activated MOSHPIT environment:
 
 ```bash
 mosh tools view /scratch/Study1/results/Study1-report.qzv

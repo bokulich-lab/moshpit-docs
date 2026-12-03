@@ -31,7 +31,7 @@ mosh sourmash compare \
     --verbose
 ```
 
-Finally, we dereplicate the genomes using the distance matrix and a fixed similarity threshold—the last action will 
+Finally, we dereplicate the genomes using the distance matrix and a fixed similarity threshold—the last [action](https://news.rachis.org/en/latest/glossary/#term-action) will 
 simply choose the most complete genome from all the genomes belonging to the same cluster, given a similarity threshold:
 
 ```{code} bash

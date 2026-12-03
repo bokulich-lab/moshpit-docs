@@ -5,12 +5,12 @@ authors:
 # Assembled sequences annotation
 
 In this section we will focus on AMR gene annotation of assembled sequences using 
-the plugin q2-amrfinderplus.
+the [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin) q2-amrfinderplus.
 
 ## Fetch database
 
 First we need to fetch the AMRFinderPlus database with the `fetch-amrfinderplus-db` 
-action. It automatically downloads the newest version of the database.
+[action](https://news.rachis.org/en/latest/glossary/#term-action). It automatically downloads the newest version of the database.
 
 ```{code} bash
 mosh amrfinderplus fetch-amrfinderplus-db \
@@ -66,7 +66,7 @@ mosh amrfinderplus annotate \
 
 ## Tabulate annotations
 
-With the `tabulate` visualizer of the q2-metadata plugin it is possible to generate a 
+With the `tabulate` [visualizer](https://news.rachis.org/en/latest/glossary/#term-visualizer) of the q2-metadata plugin it is possible to generate a 
 tabular combined view of the AMR annotations.  
 
 ```{code} bash
@@ -75,4 +75,4 @@ mosh metadata tabulate \
     --o-visualization amrfinderplus_annotations_tabulated.qzv
 ```
 
-Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/amrfinderplus_annotations_tabulated.qzv).
+Your [visualization](https://news.rachis.org/en/latest/glossary/#term-visualization) should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/amrfinderplus_annotations_tabulated.qzv).

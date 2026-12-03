@@ -6,7 +6,7 @@ authors:
 # How to assemble contigs
 
 ::::{tip} Goal
-Produce a `SampleData[Contigs]` artifact from paired-end (or single-end) reads and evaluate the quality of the resulting assembly.
+Produce a `SampleData[Contigs]` [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact) from paired-end (or single-end) reads and evaluate the quality of the resulting assembly.
 ::::
 
 ::::{note} Prerequisites
@@ -17,7 +17,7 @@ A `SampleData[PairedEndSequencesWithQuality]` (or `SampleData[SequencesWithQuali
 
 ## Step 1 — Assemble reads with MEGAHIT
 
-[MEGAHIT](#q2-action-assembly--assemble-megahit) builds a simplified De Bruijn graph from your reads and outputs assembled contigs. It is the recommended assembler in the [assembly](#q2-plugin-assembly) plugin for most metagenomic datasets.
+[MEGAHIT](#q2-action-assembly--assemble-megahit) builds a simplified De Bruijn graph from your reads and outputs assembled contigs. It is the recommended assembler in the [assembly](#q2-plugin-assembly) [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin) for most metagenomic datasets.
 
 `````{tab-set}
 ````{tab-item} With parsl parallelization
@@ -67,7 +67,7 @@ SPAdes is generally more accurate but substantially slower and more memory-inten
 
 :::{seealso} **Starting from external contigs**
 :class: dropdown
-If you have contigs assembled outside of MOSHPIT (e.g., from a previous run), you can import them with:
+If you have contigs assembled outside of MOSHPIT (e.g., from a previous run), you can [import](https://news.rachis.org/en/latest/glossary/#term-import) them with:
 ```{code} bash
 mosh tools cache-import \
     --type 'SampleData[Contigs]' \
@@ -89,7 +89,7 @@ See the [import how-to](data-import) for more details.
 
 ## Step 2 — Evaluate assembly quality
 
-After assembly, assess contig quality before spending resources on indexing and binning. Two complementary actions are available.
+After assembly, assess contig quality before spending resources on indexing and binning. Two complementary [actions](https://news.rachis.org/en/latest/glossary/#term-action) are available.
 
 ### Quick evaluation with [`evaluate-contigs`](#q2-action-assembly--evaluate-contigs)
 
@@ -134,7 +134,7 @@ mosh assembly filter-contigs \
     --verbose
 ```
 
-To retain only specific samples (or drop empty samples after length filtering), pass sample metadata and an optional `--p-where` clause:
+To retain only specific samples (or drop empty samples after length filtering), pass [sample metadata](https://news.rachis.org/en/latest/glossary/#term-sample-metadata) and an optional `--p-where` clause:
 
 ```{code} bash
 mosh assembly filter-contigs \
@@ -151,7 +151,7 @@ mosh assembly filter-contigs \
 
 ## QC checkpoint
 
-Before proceeding to binning, check the following in your assembly QC visualization:
+Before proceeding to binning, check the following in your assembly QC [visualization](https://news.rachis.org/en/latest/glossary/#term-visualization):
 
 - **N50** — a higher N50 means your reads were assembled into longer contigs; values above 10–50 kbp are generally considered good for complex metagenomes.
 - **Number of contigs** — a very large number of short contigs indicates a fragmented assembly; consider adjusting `--p-min-contig-len` or using a different preset.

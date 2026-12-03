@@ -17,7 +17,7 @@ to genome lengths and present the results using one of the available metrics
 
 ## MAG indexing
 Similarly to how it was done for MAG recovery, we first need to index our dereplicated 
-MAGs. We can do it using the `index-derep-mags` action from the `q2-assembly` plugin:
+MAGs. We can do it using the `index-derep-mags` [action](https://news.rachis.org/en/latest/glossary/#term-action) from the `q2-assembly` [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin):
 
 ```{code} bash
 mosh assembly index-derep-mags \
@@ -105,4 +105,4 @@ mosh taxa barplot \
     --verbose
 ```
 
-Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/end-to-end/mags-taxa-barplot.qzv).
+Your [visualization](https://news.rachis.org/en/latest/glossary/#term-visualization) should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/end-to-end/mags-taxa-barplot.qzv).

@@ -10,14 +10,14 @@ Collapse a multi-sample `SampleData[MAGs]` collection into a single representati
 ::::
 
 ::::{note} Prerequisites
-A quality-filtered `SampleData[MAGs]` artifact from [binning](bin-mags) and the original reads used to generate those MAGs.
+A quality-filtered `SampleData[MAGs]` [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact) from [binning](bin-mags) and the original reads used to generate those MAGs.
 ::::
 
 ---
 
 ## Step 1 — Compute MinHash signatures with [`compute`](#q2-action-sourmash-compute)
 
-Compute a compact MinHash sketch for each MAG in every sample using the [sourmash](#q2-plugin-sourmash) plugin. These sketches are used to estimate pairwise genome similarity without a full alignment:
+Compute a compact MinHash sketch for each MAG in every sample using the [sourmash](#q2-plugin-sourmash) [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin). These sketches are used to estimate pairwise genome similarity without a full alignment:
 
 ```{code} bash
 mosh sourmash compute \
@@ -146,7 +146,7 @@ mosh mag get-feature-lengths \
 
 ## Step 7 — Estimate abundance with [`estimate-abundance`](#q2-action-mag-estimate-abundance)
 
-Normalize read counts by MAG length and sequencing depth to produce either RPKM or TPM abundance estimates:
+Normalize read counts by MAG length and [sequencing depth](https://news.rachis.org/en/latest/glossary/#term-sequencing-depth) to produce either RPKM or TPM abundance estimates:
 
 ```{code} bash
 mosh mag estimate-abundance \

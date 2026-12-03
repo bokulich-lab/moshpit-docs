@@ -104,7 +104,7 @@ mosh annotate classify-kraken2 \
     --verbose
 ```
 
-Then we will convert a Kraken 2 report into a generic taxonomy artifact for downstream analyses.
+Then we will convert a Kraken 2 report into a generic taxonomy [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact) for downstream analyses.
 ```{code} bash
 mosh annotate kraken2-to-mag-features \
     --i-reports cache:kraken_reports_mags_derep \
@@ -122,4 +122,4 @@ mosh taxa barplot \
     --o-visualization results/mags-derep-taxa-bar-plot.qzv \
     --verbose
 ```
-Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/cocoa/mags-derep-taxa-bar-plot.qzv).
+Your [visualization](https://news.rachis.org/en/latest/glossary/#term-visualization) should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/cocoa/mags-derep-taxa-bar-plot.qzv).

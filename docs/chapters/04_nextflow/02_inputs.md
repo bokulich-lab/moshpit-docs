@@ -10,7 +10,7 @@ Configure **one input method per run**. The workflow chooses the first configure
 | 3 | SRA data | `fondueAccessionIds`, `email` | TSV with an `id` column |
 | 4 | MASON simulation | `read_simulation.samples` | **CSV** with the five columns below |
 
-The workflow does not take a reads `.qza` path directly. Store an artifact in an artifact cache for the cache route, or provide FASTQ files through a manifest.
+The workflow does not take a reads `.qza` path directly. Store an [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact) in an [artifact cache](https://news.rachis.org/en/latest/glossary/#term-artifact-cache) for the cache route, or provide FASTQ files through a manifest.
 
 ## FASTQ manifest
 
@@ -34,7 +34,7 @@ Sample2,/data/Sample2.fastq.gz
 inputReadsManifest: /data/manifest.csv
 ```
 
-Use unique sample IDs and accessible absolute paths. Choose simple IDs without whitespace or shell punctuation; sample IDs become directory names and cache-key suffixes. The workflow imports each sample into its own artifact cache.
+Use unique sample IDs and accessible absolute paths. Choose simple IDs without whitespace or shell punctuation; sample IDs become directory names and cache-key suffixes. The workflow [imports](https://news.rachis.org/en/latest/glossary/#term-import) each sample into its own artifact cache.
 
 ## Existing reads in an artifact cache
 

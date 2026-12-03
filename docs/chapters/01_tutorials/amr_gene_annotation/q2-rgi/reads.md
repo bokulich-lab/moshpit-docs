@@ -9,13 +9,13 @@ In this section we will focus on mapping metagenomic reads to AMR genes using q2
 ## Fetch databases
 
 To run any analysis with q2-rgi, we first have to download the CARD databases
-with the `fetch-card-db` action. The action downloads and preprocesses the latest 
+with the `fetch-card-db` [action](https://news.rachis.org/en/latest/glossary/#term-action). The action downloads and preprocesses the latest 
 versions of the CARD, 
 WildCARD, and kmer databases, where CARD contains curated antibiotic resistance genes,
 WildCARD includes predicted resistance genes from environmental genomes, and the 
 k-mer databases provide precomputed unique k-mers for pathogen-of-origin predictions. 
 The CARD and WildCARD databases are combined into a single 
-artifact, while the k-mer databases are stored in separate artifacts. The CARD and 
+[artifact](https://news.rachis.org/en/latest/glossary/#term-artifact), while the k-mer databases are stored in separate artifacts. The CARD and 
 WildCARD databases are used to annotate sequences with ARGs, while the k-mer 
 database is used to predict the taxonomic origin of ARGs.
 
@@ -100,8 +100,8 @@ mosh rgi annotate-reads-card \
 `````
 ## Tabulate annotations
 
-With the `tabulate` visualizer of the q2-metadata plugin it is possible to generate a 
-tabular combined view of the AMR annotations. The output visualization supports 
+With the `tabulate` [visualizer](https://news.rachis.org/en/latest/glossary/#term-visualizer) of the q2-metadata [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin) it is possible to generate a 
+tabular combined view of the AMR annotations. The output [visualization](https://news.rachis.org/en/latest/glossary/#term-visualization) supports 
 interactive 
 filtering, sorting, and exporting to common file formats. All AMR annotations from 
 q2-amrfinderplus and q2-rgi are supported to be used with the tabulate action. 

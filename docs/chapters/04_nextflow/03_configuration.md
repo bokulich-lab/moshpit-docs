@@ -27,7 +27,7 @@ The configuration snippets in the following guides are **edits to sections of yo
 | `email` | Required for SRA retrieval through q2-fondue. |
 | `archive` | Keep `false` while developing a run. Archiving removes original per-sample caches after verified ZIP creation. |
 
-The code can use plugin-specific containers too. A single complete MOSHPIT environment/image is the easiest starting point; confirm that it includes every selected plugin and MultiQC.
+The code can use plugin-specific containers too. A single complete MOSHPIT environment/image is the easiest starting point; confirm that it includes every selected [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin) and MultiQC.
 
 ## Turn stages on or off
 

@@ -1,7 +1,7 @@
 (nf-moshpit-quick-start)=
 # Quick start
 
-This first run imports **paired-end FASTQ files**, processes them with fastp, and produces QC reports. Assembly and database-dependent analyses are disabled so you can check your inputs and runtime first. Use a small representative sample before scaling up.
+This first run [imports](https://news.rachis.org/en/latest/glossary/#term-import) **paired-end FASTQ files**, processes them with fastp, and produces QC reports. Assembly and database-dependent analyses are disabled so you can check your inputs and runtime first. Use a small representative sample before scaling up.
 
 ## 1. Prepare the software
 
@@ -116,6 +116,6 @@ Activate MOSHPIT to open the report:
 mosh tools view /absolute/path/FirstRun/results/FirstRun-report.qzv
 ```
 
-Inspect read retention and fastp quality metrics before adding analyses. A successful run can still exclude samples whose reads were all removed during QC. [Results and resuming](#nf-moshpit-results) explains how to inspect caches and save artifacts.
+Inspect read retention and fastp quality metrics before adding analyses. A successful run can still exclude samples whose reads were all removed during QC. [Results and resuming](#nf-moshpit-results) explains how to inspect caches and save [artifacts](https://news.rachis.org/en/latest/glossary/#term-artifact).
 
 **Next:** choose your [analysis steps](#nf-moshpit-configuration). For another source of reads, go to [Inputs](#nf-moshpit-inputs).

@@ -1,8 +1,8 @@
 (data-export)=
 # How to connect with other tools
 MOSHPIT offers various ways of visualizing and processing your data further, but sometimes you may want to use other tools 
-that are not (yet) available through MOSHPIT. This is, of course, possible and very easy to do: you can export your data 
-from any artifact and use it with any of your other favourite tools, as long as the underlying format is compatible. 
+that are not (yet) available through MOSHPIT. This is, of course, possible and very easy to do: you can [export](https://news.rachis.org/en/latest/glossary/#term-export) your data 
+from any [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact) and use it with any of your other favourite tools, as long as the underlying format is compatible. 
 The formats that MOSHPIT supports are common and should be readable by most bioinformatics tools - most of the time, the 
 artifacts will contain data in the original format that the underlying tool uses. Below are some examples of how you can
 export data from MOSHPIT and connect it with other tools.

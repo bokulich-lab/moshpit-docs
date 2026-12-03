@@ -9,7 +9,7 @@ In this section we will focus on the taxonomic classification of shotgun metagen
 We will use the data obtained in the [data retrieval section](../00_data_retrieval.md).
 
 ## Approach 1: Kraken 2
-Before we can use Kraken 2, we need to build or download a database. We will use the `build-kraken-db` action to fetch the PlusPF database 
+Before we can use Kraken 2, we need to build or download a database. We will use the `build-kraken-db` [action](https://news.rachis.org/en/latest/glossary/#term-action) to fetch the PlusPF database 
 from [here](https://benlangmead.github.io/aws-indexes/k2) - this database covers RefSeq sequences for archaea, bacteria, viral, plasmid, 
 human, UniVec_Core, protozoa and fungi.
 ```{code} bash
@@ -99,7 +99,7 @@ mosh annotate estimate-bracken \
     --verbose
 ```
 
-To remove the unclassified read fraction we can use the `filter-table` action from the `q2-taxa` plugin:
+To remove the unclassified read fraction we can use the `filter-table` action from the `q2-taxa` [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin):
 ```{code} bash
 mosh taxa filter-table \
     --i-table cache:bracken_ft \
@@ -119,7 +119,7 @@ mosh annotate fetch-kaiju-db \
     --verbose
 ```
 
-We run Kaiju with the confidence of 0.1 using the paired-end reads as a query and the database artifact that was generated in the previous step:
+We run Kaiju with the confidence of 0.1 using the paired-end reads as a query and the database [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact) that was generated in the previous step:
 
 :::{hint} With parsl parallelization
 :class: dropdown
@@ -195,4 +195,4 @@ mosh taxa barplot \
     --m-metadata-file metadata.tsv \
     --o-visualization results/kaiju-barplot.qzv
 ```
-Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/cocoa/kaiju-barplot.qzv).
+Your [visualization](https://news.rachis.org/en/latest/glossary/#term-visualization) should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/cocoa/kaiju-barplot.qzv).

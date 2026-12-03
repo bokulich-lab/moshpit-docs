@@ -27,12 +27,12 @@ After correcting an execution issue, follow [the resumption instructions](#nf-mo
 
 ## Input format problems
 
-Use the [input examples](#nf-moshpit-inputs) to check the delimiter and column names. FASTQ manifests and MASON sample sheets use CSV. Cached-read metadata and SRA accession lists use TSV with an `id` column.
+Use the [input examples](#nf-moshpit-inputs) to check the delimiter and column names. FASTQ manifests and MASON sample sheets use CSV. Cached-read [metadata](https://news.rachis.org/en/latest/glossary/#term-metadata) and SRA accession lists use TSV with an `id` column.
 
 (nf-moshpit-cache-input-issue)=
 ## Existing-cache input creates no partitions
 
-Run `mosh tools cache-status --cache /path/to/reads-cache` on the directory configured as `inputReadsCache`. Set `inputReads` to the key listed for the demultiplexed reads and check that the metadata IDs match the artifact's sample IDs.
+Run `mosh tools cache-status --cache /path/to/reads-cache` on the directory configured as `inputReadsCache`. Set `inputReads` to the key listed for the demultiplexed reads and check that the metadata IDs match the [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact)'s sample IDs.
 
 ## Report a reproducible issue
 

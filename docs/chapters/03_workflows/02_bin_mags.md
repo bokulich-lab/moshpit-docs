@@ -6,7 +6,7 @@ authors:
 # How to bin MAGs
 
 ::::{tip} Goal
-Produce a quality-filtered `SampleData[MAGs]` artifact from assembled contigs, with a BUSCO completeness/contamination assessment and a `BUSCOResults` table you can use to drive dereplication.
+Produce a quality-filtered `SampleData[MAGs]` [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact) from assembled contigs, with a BUSCO completeness/contamination assessment and a `BUSCOResults` table you can use to drive dereplication.
 ::::
 
 ::::{note} Prerequisites
@@ -17,7 +17,7 @@ A `SampleData[Contigs]` artifact from [assembly](assemble-contigs) and the origi
 
 ## Step 1 — Index contigs with [`index-contigs`](#q2-action-assembly--index-contigs)
 
-Build a Bowtie2 index for each sample's contigs using the [assembly](#q2-plugin-assembly) plugin. This index enables read mapping in the next step and is required by both binners.
+Build a Bowtie2 index for each sample's contigs using the [assembly](#q2-plugin-assembly) [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin). This index enables read mapping in the next step and is required by both binners.
 
 `````{tab-set}
 ````{tab-item} With parsl parallelization
@@ -83,7 +83,7 @@ Two binners are available in the [mag](#q2-plugin-mag) plugin. Both take the sam
 
 `````{tab-set}
 ````{tab-item} MetaBAT 2
-[`bin-contigs-metabat`](#q2-action-mag-bin-contigs-metabat) uses tetranucleotide frequency together with coverage information to group contigs. It is fast, well-established, and explicitly outputs the contigs that could not be assigned to any bin (`unbinned-contigs`), which is used later in the BUSCO visualization.
+[`bin-contigs-metabat`](#q2-action-mag-bin-contigs-metabat) uses tetranucleotide frequency together with coverage information to group contigs. It is fast, well-established, and explicitly outputs the contigs that could not be assigned to any bin (`unbinned-contigs`), which is used later in the BUSCO [visualization](https://news.rachis.org/en/latest/glossary/#term-visualization).
 
 ```{code} bash
 mosh mag bin-contigs-metabat \

@@ -1,7 +1,7 @@
 (nf-moshpit-databases)=
 # Reference databases
 
-You only need databases for the methods you enable. The [read-QC quick start](#nf-moshpit-quick-start) needs none. For most database settings, supply both an **artifact cache directory** and a **key in that cache**; a raw database directory or `.qza` filename is not interchangeable with a cache key.
+You only need databases for the methods you enable. The [read-QC quick start](#nf-moshpit-quick-start) needs none. For most database settings, supply both an **[artifact cache](https://news.rachis.org/en/latest/glossary/#term-artifact-cache) directory** and a **key in that cache**; a raw database directory or `.qza` filename is not interchangeable with a cache key.
 
 ## Prepare a shared database cache
 
@@ -16,7 +16,7 @@ mosh tools cache-store \
 mosh tools cache-status --cache /data/reference-cache
 ```
 
-Only run `cache-create` when creating a new cache. Store artifacts with the semantic type required by the consuming action. See [Using the artifact cache](#artifact-cache) for further cache operations.
+Only run `cache-create` when creating a new cache. Store [artifacts](https://news.rachis.org/en/latest/glossary/#term-artifact) with the [semantic type](https://news.rachis.org/en/latest/glossary/#term-semantic-type) required by the consuming [action](https://news.rachis.org/en/latest/glossary/#term-action). See [Using the artifact cache](#artifact-cache) for further cache operations.
 
 For Kraken 2 plus Bracken, an example parameter section is:
 

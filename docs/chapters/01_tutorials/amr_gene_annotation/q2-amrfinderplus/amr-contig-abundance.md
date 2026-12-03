@@ -8,8 +8,8 @@ authors:
 In this section, we focus on estimating **per-sample abundances of AMR features** 
 detected in assembled contigs. For this, we will estimate contig abundances from 
 read mappings, normalize them by contig length and link them to AMR annotations to 
-obtain an abundance table of AMR features across samples. This section uses plugins 
-included in the pathogenome and MOSHPIT distributions. You can find 
+obtain an abundance table of AMR features across samples. This section uses [plugins](https://news.rachis.org/en/latest/glossary/#term-plugin) 
+included in the pathogenome and MOSHPIT [distributions](https://news.rachis.org/en/latest/glossary/#term-distribution). You can find 
 detailed installation instructions on the 
 [rachis-library](https://library.rachis.org/quickstart).
 
@@ -96,7 +96,7 @@ mosh feature-table heatmap \
     --o-visualization amrfinderplus_heatmap.qzv
 ```
 
-Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/amrfinderplus_heatmap.qzv).
+Your [visualization](https://news.rachis.org/en/latest/glossary/#term-visualization) should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/amrfinderplus_heatmap.qzv).
 
 ## Summarize abundances
 Lastly, we can generate a summarization of the AMR gene abundances.
@@ -110,7 +110,7 @@ mosh feature-table summarize \
 Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/amrfinderplus_abundances_summary.qzv).
 
 ```{tip} Tips
-- **No AMR hits?** Ensure the AMRFinderPlus database artifact is current and that 
+- **No AMR hits?** Ensure the AMRFinderPlus database [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact) is current and that 
 predicted proteins were provided.
 - **Empty after filtering?** Verify contig IDs match between abundance and annotation artifacts.
 - **Performance.** Adjust `--p-threads`; consider batching for large assemblies.

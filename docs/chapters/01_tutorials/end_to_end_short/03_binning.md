@@ -13,7 +13,7 @@ Looking for a concise recipe you can adapt to your own data? See [How to bin MAG
 ## Read mapping
 Before we continue to assemble MAGs, we need to index the contigs obtained in the assembly step and map the original 
 reads to those contigs using that index. This read mapping can then be used by the contig binner to figure out which 
-contigs originated from the same genome and put those together. Run the actions below to index the contigs and map the 
+contigs originated from the same genome and put those together. Run the [actions](https://news.rachis.org/en/latest/glossary/#term-action) below to index the contigs and map the 
 reads to the generated index:
 
 ### Contig indexing
@@ -77,7 +77,7 @@ mosh assembly map-reads \
 ## Contig binning
 Finally, we are ready to perform contig binning. This process involves categorizing contigs into distinct bins or groups 
 based on their likely origin from different microbial species or strains within a mixed community. MOSHPIT supports 
-multiple binners through the [q2-mag](https://github.com/bokulich-lab/q2-mag) plugin—here we show two options: 
+multiple binners through the [q2-mag](https://github.com/bokulich-lab/q2-mag) [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin)—here we show two options: 
 [MetaBAT 2](https://doi.org/10.7717/peerj.7359), which uses tetranucleotide frequency together with abundance 
 (coverage) information, and [SemiBin2](https://doi.org/10.1093/bioinformatics/btad209), a deep-learning approach 
 that can leverage pre-trained models for common environments.
@@ -88,7 +88,7 @@ to continue; the downstream quality-control steps work with either set of output
 `````{tab-set}
 ````{tab-item} MetaBAT 2
 MetaBAT 2 is a fast binner that also reports contigs that could not be assigned to any bin. 
-Those unbinned contigs are used later in the BUSCO visualization.
+Those unbinned contigs are used later in the BUSCO [visualization](https://news.rachis.org/en/latest/glossary/#term-visualization).
 
 ```{code} bash
 mosh mag bin-contigs-metabat \
@@ -106,7 +106,7 @@ mosh mag bin-contigs-metabat \
 ````{tab-item} SemiBin2
 SemiBin2 uses deep learning together with coverage information to group contigs into bins. For this mock-community 
 tutorial we use the `global` pre-trained model setting. Unlike MetaBAT 2, SemiBin2 does not return a 
-separate unbinned-contigs artifact.
+separate unbinned-contigs [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact).
 
 ```{code} bash
 mosh mag bin-contigs-semibin2 \

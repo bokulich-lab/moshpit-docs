@@ -13,7 +13,7 @@ reads. Another common question in shotgun metagenomics is what biochemical funct
 present in a sample. For read-based functional profiling we will use 
 [HUMAnN 3](https://doi.org/10.7554/eLife.65088), which maps reads to microbial gene 
 families and reconstructs metabolic pathway abundances. In MOSHPIT, HUMAnN 3 is 
-available through the [q2-humann3](https://github.com/bokulich-lab/q2-humann3) plugin.
+available through the [q2-humann3](https://github.com/bokulich-lab/q2-humann3) [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin).
 
 HUMAnN 3 first performs taxonomic prescreening with MetaPhlAn 3, then searches reads 
 against a nucleotide database (ChocoPhlAn) and a translated protein database (UniRef). 
@@ -26,10 +26,10 @@ below may take a long time to run and require tens of gigabytes of disk space. I
 are working on a laptop, consider running this section on a workstation or HPC cluster.
 ```
 
-We will use the same `reads.qza` artifact generated in the [assembly section](assembly).
+We will use the same `reads.qza` [artifact](https://news.rachis.org/en/latest/glossary/#term-artifact) generated in the [assembly section](assembly).
 
 ```{attention}
-The functionality in this section is not available in the core MOSHPIT distribution.
+The functionality in this section is not available in the core MOSHPIT [distribution](https://news.rachis.org/en/latest/glossary/#term-distribution).
 Instead, it is provided by the separate `q2-humann3` plugin. Installation and usage
 instructions are available from the rachis-library:
 <https://library.rachis.org/plugins/bokulich-lab/q2-humann3>.
@@ -38,7 +38,7 @@ instructions are available from the rachis-library:
 ## Database preparation
 Before running HUMAnN 3, we need to download three reference databases. The 
 `q2-humann3` plugin stages each database as an artifact that can be passed 
-directly to the profiling action.
+directly to the profiling [action](https://news.rachis.org/en/latest/glossary/#term-action).
 
 First, download the ChocoPhlAn nucleotide database used for mapping reads to microbial 
 gene families:
@@ -72,7 +72,7 @@ mosh humann3 download-translated-search-database \
 
 ## Run HUMAnN 3
 With the databases in place, we can profile the tutorial reads using the `run-humann` 
-pipeline action. This action runs HUMAnN 3 on every sample in the input artifact and 
+[pipeline](https://news.rachis.org/en/latest/glossary/#term-pipeline) action. This action runs HUMAnN 3 on every sample in the input artifact and 
 returns merged tables of gene families, pathways, MetaPhlAn profiles, and reactions.
 
 `````{tab-set}

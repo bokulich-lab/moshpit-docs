@@ -1,6 +1,6 @@
 (setup)=
 # How to install MOSHPIT
-MOSHPIT is available as a [`rachis`](https://rachis.org) distribution. You can find detailed installation instructions 
+MOSHPIT is available as a [`rachis`](https://rachis.org) [distribution](https://news.rachis.org/en/latest/glossary/#term-distribution). You can find detailed installation instructions 
 on the [rachis-library](https://library.rachis.org/quickstart/moshpit) page. 
 
 ## Quick start
@@ -41,7 +41,7 @@ docker run \
 ```{attention}
 This version is provided without any guarantee on the new features - these are under active development so 
 some bugs are possible. If you uncover any unexpected behaviour, feel free to report in on our GitHub issue 
-tracker of the respective plugin repository. 
+tracker of the respective [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin) repository. 
 ```
 
 ````{note} Linux (Ubuntu)

@@ -4,7 +4,7 @@ The datasets originating from shotgun metagenomics experiments can demand substa
 storage capacity. Fetching those from online archives like [Sequence Read Archive (SRA)](https://www.ncbi.nlm.nih.gov/sra) 
 or [European Nucleotide Archive (ENA)](https://www.ebi.ac.uk/ena/browser/) can take, hence, 
 take a lot of time if the download process is not parallelized in any way. The [q2-fondue](https://github.com/bokulich-lab/q2-fondue) 
-plugin allows users to easily fetch datasets from the SRA archive by simply providing 
+[plugin](https://news.rachis.org/en/latest/glossary/#term-plugin) allows users to easily fetch datasets from the SRA archive by simply providing 
 a list of accession IDs. Since the 2025.7 release of the plugin it is also possible to accelerate 
 the download process by using the built-in [parsl parallelization](parsl) support.
 
@@ -15,7 +15,7 @@ would like to request **5 workers** which will be fetching the samples in parall
 :::
 
 We are assuming here that you already imported your accession IDs into the `NCBIAccessionIDs` 
-artifact (see [here](https://github.com/bokulich-lab/q2-fondue#import-accession-ids) for more info). 
+[artifact](https://news.rachis.org/en/latest/glossary/#term-artifact) (see [here](https://github.com/bokulich-lab/q2-fondue#import-accession-ids) for more info). 
 You will first need to construct a parsl config matching your resource requirements:
 
 ## Scenario 1: you are fetching on a local machine
@@ -57,7 +57,7 @@ at a time, so requesting more than one CPU will not speed up the process.
 ::::
 
 Both of the above configurations will result in a pool of five workers, one CPU each. 
-You can then run the `get-sequences` action in the following way:
+You can then run the `get-sequences` [action](https://news.rachis.org/en/latest/glossary/#term-action) in the following way:
 ```shell
 mosh fondue get-sequences \
     --i-accession-ids <path to the accession ids> \

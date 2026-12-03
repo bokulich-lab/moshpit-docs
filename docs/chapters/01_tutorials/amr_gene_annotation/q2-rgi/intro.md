@@ -15,7 +15,7 @@ contributions to resistance.
 
 ## Installation
 
-q2-rgi isn't part of the MOSHPIT distribution and has to 
+q2-rgi isn't part of the MOSHPIT [distribution](https://news.rachis.org/en/latest/glossary/#term-distribution) and has to 
 be installed separately. Please follow these 
 [installation instructions](https://library.rachis.org/plugins/bokulich-lab/q2-rgi).
  

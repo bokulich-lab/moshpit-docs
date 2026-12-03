@@ -1,6 +1,6 @@
 (parsl)=
 # How to use parsl parallelization
-Many actions can be parallelized by executing actions on smaller subsets of the data 
+Many [actions](https://news.rachis.org/en/latest/glossary/#term-action) can be parallelized by executing actions on smaller subsets of the data 
 called **partitions**. To make use of parallelization, you will need a [parsl](https://parsl.readthedocs.io/en/stable/index.html) config file which 
 will define the resources available to the parallel execution. You can read more about how parallelization 
 works in [`rachis`](https://rachis.org) by heading to one of the following resources:

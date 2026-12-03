@@ -8,7 +8,7 @@ authors:
 
 This tutorial will guide you through the process of analyzing metagenomic data using MOSHPIT. 
 The tutorial is divided into several chapters, each focusing on a different aspect of metagenomic data analysis. 
-We will use a small published dataset to demonstrate the capabilities of most of the methods available in MOSHPIT.
+We will use a small published dataset to demonstrate the capabilities of most of the [methods](https://news.rachis.org/en/latest/glossary/#term-method) available in MOSHPIT.
 
 We will begin by setting up our computational environment and fetching all the necessary data (see [Setup](setup) and 
 [Data retrieval](data-retrieval)). Then, we will move to quality control and filtering of the raw reads (see 

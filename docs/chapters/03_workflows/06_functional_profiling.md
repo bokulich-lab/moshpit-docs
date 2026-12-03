@@ -34,7 +34,7 @@ Characterize the metabolic and functional capacity of your metagenomic samples. 
 The three approaches are complementary. HUMAnN 3 captures the full functional potential of all reads (including those from organisms that could not be assembled). Contig-based EggNOG annotation provides a quick gene-centric view of functional potential directly from assembled sequences, without waiting for binning. MAG-based EggNOG annotation is genome-resolved and links functions to specific reconstructed genomes, but requires the full assembly and binning pipeline.
 
 ::::{note} Prerequisites
-**Path A (HUMAnN 3):** Quality-filtered reads and the [q2-humann3](https://library.rachis.org/plugins/bokulich-lab/q2-humann3) plugin (separate installation).
+**Path A (HUMAnN 3):** Quality-filtered reads and the [q2-humann3](https://library.rachis.org/plugins/bokulich-lab/q2-humann3) [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin) (separate installation).
 **Path B (EggNOG, contig-based):** Assembled contigs from [contig assembly](assemble-contigs).
 **Path C (EggNOG, MAG-based):** Dereplicated MAGs from [binning](bin-mags) and [dereplication](dereplicate-and-abundance).
 ::::
@@ -44,7 +44,7 @@ The three approaches are complementary. HUMAnN 3 captures the full functional po
 ## Path A — Read-based functional profiling with HUMAnN 3
 
 :::{attention}
-HUMAnN 3 is provided by the separate [q2-humann3](https://library.rachis.org/plugins/bokulich-lab/q2-humann3) plugin, which requires a separate installation from the core MOSHPIT distribution. The databases are large (tens of GB) and the analysis is compute-intensive; running on an HPC cluster is recommended.
+HUMAnN 3 is provided by the separate [q2-humann3](https://library.rachis.org/plugins/bokulich-lab/q2-humann3) plugin, which requires a separate installation from the core MOSHPIT [distribution](https://news.rachis.org/en/latest/glossary/#term-distribution). The databases are large (tens of GB) and the analysis is compute-intensive; running on an HPC cluster is recommended.
 :::
 
 ### Step A1 — Download databases

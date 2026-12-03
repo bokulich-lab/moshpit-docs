@@ -11,7 +11,7 @@ Choose **one executor** and **one runtime**, then optionally add resource profil
 | `docker` | `container` | Docker image tag/reference containing the required software; Docker available to execution jobs. |
 | `singularity` | `container` | Accessible Singularity SIF image containing the required software; Singularity available on execution nodes. |
 
-The workflow invokes `qiime` and `multiqc`, so ensure both commands and every selected plugin are available. The validator checks runtime parameters, but does not activate a runtime automatically: you still need the matching `-profile`.
+The workflow invokes `qiime` and `multiqc`, so ensure both commands and every selected [plugin](https://news.rachis.org/en/latest/glossary/#term-plugin) are available. The validator checks runtime parameters, but does not activate a runtime automatically: you still need the matching `-profile`.
 
 ### Local conda
 
@@ -112,6 +112,6 @@ With Docker or Singularity, `container` is the general fallback. You can overrid
 
 For Skani, the selected image must provide q2-skani and its Skani executable. With Conda, install them in `condaEnv`. Startup validation probes the selected Conda environment with `qiime skani --help`.
 
-Prefer a complete base image and add overrides where required. Overrides must be compatible with the artifacts passed between steps.
+Prefer a complete base image and add overrides where required. Overrides must be compatible with the [artifacts](https://news.rachis.org/en/latest/glossary/#term-artifact) passed between steps.
 
 **Next:** [Monitor outputs and resume a run](#nf-moshpit-results).
