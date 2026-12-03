@@ -18,6 +18,6 @@ resistance genes, emphasizing core AMR genes that directly confer resistance.
 ## Installation
 
 q2-amrfinderplus isn't part of the MOSHPIT distribution and has to 
-be installed separately. Please follow the steps described in the QIIME2 installation 
+be installed separately. Please follow the steps described in the installation 
 instructions for the 
 [pathogenome distribution](https://library.rachis.org/quickstart/pathogenome#id-3-install-the-base-distributions-conda-environment).

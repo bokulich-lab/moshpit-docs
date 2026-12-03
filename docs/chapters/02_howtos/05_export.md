@@ -2,7 +2,7 @@
 # How to connect with other tools
 MOSHPIT offers various ways of visualizing and processing your data further, but sometimes you may want to use other tools 
 that are not (yet) available through MOSHPIT. This is, of course, possible and very easy to do: you can export your data 
-from any QIIME 2 artifact and use it with any of your other favourite tools, as long as the underlying format is compatible. 
+from any artifact and use it with any of your other favourite tools, as long as the underlying format is compatible. 
 The formats that MOSHPIT supports are common and should be readable by most bioinformatics tools - most of the time, the 
 artifacts will contain data in the original format that the underlying tool uses. Below are some examples of how you can
 export data from MOSHPIT and connect it with other tools.
@@ -11,12 +11,12 @@ export data from MOSHPIT and connect it with other tools.
 QIIME 2 does not yet support exporting data from the cache (see below). This means that you will need to manually copy the data from the 
 cache directory to a location where you can access it with other tools. In our examples, the cache directory is located directly 
 in the working directory and that is where we will copy the data from. Keep in mind that you should never tamper with the files 
-in the cache directory directly, as this may lead to broken artifacts and failed analyses. For an overview of creating and using caches, see [How to use the QIIME 2 artifact cache](artifact-cache).
+in the cache directory directly, as this may lead to broken artifacts and failed analyses. For an overview of creating and using caches, see [How to use the artifact cache](artifact-cache).
 ```
 
 ## Visualizing Kraken 2 reports with Pavian
 If you have used Kraken 2 to [classify your reads](kraken-reads), you can export the resulting reports from the corresponding 
-QIIME 2 artifact and visualize them with [Pavian](https://github.com/fbreitwieser/pavian) which will allow you to explore the 
+artifact and visualize them with [Pavian](https://github.com/fbreitwieser/pavian) which will allow you to explore the 
 taxonomic composition of your samples in an interactive way. To export the Kraken 2 reports, you can use the following commands:
 
 `````{tab-set}

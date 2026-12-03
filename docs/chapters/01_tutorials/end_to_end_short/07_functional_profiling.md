@@ -37,7 +37,7 @@ instructions are available from the rachis-library:
 
 ## Database preparation
 Before running HUMAnN 3, we need to download three reference databases. The 
-`q2-humann3` plugin stages each database as a QIIME 2 artifact that can be passed 
+`q2-humann3` plugin stages each database as an artifact that can be passed 
 directly to the profiling action.
 
 First, download the ChocoPhlAn nucleotide database used for mapping reads to microbial 
@@ -130,7 +130,7 @@ the functional profiling workflow. Comparing the two can be a useful sanity chec
 though the tools use different reference databases and classification strategies.
 
 To plot species-level abundances, convert the merged MetaPhlAn profile into standard 
-QIIME 2 feature table and taxonomy artifacts using the `metaphlan-taxon` action from 
+feature table and taxonomy artifacts using the `metaphlan-taxon` action from 
 the `q2-sapienns` plugin:
 
 ```{code} bash
@@ -160,7 +160,7 @@ qiime taxa barplot2 \
 HUMAnN pathway tables are stratified by default, meaning that the same pathway can 
 appear multiple times with taxonomic suffixes. For an overview plot across samples, it 
 is often easier to work with a destratified table. We can convert the pathway 
-abundances into standard QIIME 2 feature table and taxonomy artifacts using the 
+abundances into standard feature table and taxonomy artifacts using the 
 `humann-pathway` action from the `q2-sapienns` plugin:
 
 ```{code} bash

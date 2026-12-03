@@ -102,7 +102,7 @@ humann3:
     additionalFlags: ""
 ```
 
-Configure **ChocoPhlAn, translated-search, and MetaPhlAn** databases. Container runs can use `containerHumann3`; the image must also provide the `sapienns` conversion actions invoked by the workflow. Results include gene families, pathway abundance, reactions, and MetaPhlAn profiles, plus converted QIIME 2 tables/taxonomy where applicable.
+Configure **ChocoPhlAn, translated-search, and MetaPhlAn** databases. Container runs can use `containerHumann3`; the image must also provide the `sapienns` conversion actions invoked by the workflow. Results include gene families, pathway abundance, reactions, and MetaPhlAn profiles, plus converted tables/taxonomy where applicable.
 
 `memory_use` accepts `minimum` or `maximum`; `pathways` selects the pathway system. `conversion.destratify` controls whether gene-family contributions are combined across taxa. Other nucleotide/translated-search thresholds are listed in the workflow template.
 

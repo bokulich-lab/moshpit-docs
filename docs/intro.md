@@ -82,7 +82,7 @@ Not sure where to begin? The **How-to Guides** section is organized into two sub
 The full **Tutorials** walk through complete analyses on real and simulated datasets: the [End-to-end MAG reconstruction tutorial](assembly) is the best starting point if you are new to MOSHPIT.
 
 ---
-You may also want to check out these other QIIME 2 plugins for antimicrobial resistance gene ({term}`ARG`) detection and viromics applications. These plugins are not covered in this tutorial. They have their own installation instructions and tutorials (see the wiki page on the respective GitHub repositories). You can use these plugins with some of the artifacts produced by q2-assembly, q2-mag, and q2-annotate:
+You may also want to check out these other plugins for antimicrobial resistance gene ({term}`ARG`) detection and viromics applications. These plugins are not covered in this tutorial. They have their own installation instructions and tutorials (see the wiki page on the respective GitHub repositories). You can use these plugins with some of the artifacts produced by q2-assembly, q2-mag, and q2-annotate:
 
 ::::{grid} 1 1 2 3
 

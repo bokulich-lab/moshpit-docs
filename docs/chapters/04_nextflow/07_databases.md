@@ -1,7 +1,7 @@
 (nf-moshpit-databases)=
 # Reference databases
 
-You only need databases for the methods you enable. The [read-QC quick start](#nf-moshpit-quick-start) needs none. For most database settings, supply both a **QIIME 2 cache directory** and a **key in that cache**; a raw database directory or `.qza` filename is not interchangeable with a cache key.
+You only need databases for the methods you enable. The [read-QC quick start](#nf-moshpit-quick-start) needs none. For most database settings, supply both an **artifact cache directory** and a **key in that cache**; a raw database directory or `.qza` filename is not interchangeable with a cache key.
 
 ## Prepare a shared database cache
 

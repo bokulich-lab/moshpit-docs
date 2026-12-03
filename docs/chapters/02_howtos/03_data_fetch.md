@@ -4,7 +4,7 @@ The datasets originating from shotgun metagenomics experiments can demand substa
 storage capacity. Fetching those from online archives like [Sequence Read Archive (SRA)](https://www.ncbi.nlm.nih.gov/sra) 
 or [European Nucleotide Archive (ENA)](https://www.ebi.ac.uk/ena/browser/) can take, hence, 
 take a lot of time if the download process is not parallelized in any way. The [q2-fondue](https://github.com/bokulich-lab/q2-fondue) 
-plugin allows QIIME 2 users to easily fetch datasets from the SRA archive by simply providing 
+plugin allows users to easily fetch datasets from the SRA archive by simply providing 
 a list of accession IDs. Since the 2025.7 release of the plugin it is also possible to accelerate 
 the download process by using the built-in [parsl parallelization](parsl) support.
 

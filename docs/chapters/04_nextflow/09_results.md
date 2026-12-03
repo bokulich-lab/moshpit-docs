@@ -1,7 +1,7 @@
 (nf-moshpit-results)=
 # Results, caches, and resuming
 
-Start by opening the QC reports and checking how many samples and reads were retained. Then inspect the artifacts for the analyses you enabled. The workflow stores data in QIIME 2 caches and publishes selected `.qza`/`.qzv` files.
+Start by opening the QC reports and checking how many samples and reads were retained. Then inspect the artifacts for the analyses you enabled. The workflow stores data in artifact caches and publishes selected `.qza`/`.qzv` files.
 
 ## Where results go
 
@@ -89,7 +89,7 @@ nextflow run bokulich-lab/nf-moshpit \
   -resume
 ```
 
-Keep the workflow revision (`-r`) and profiles from your original run; the example assumes that run used `2026.10.1`. Preserve `.nextflow/`, the work directory, stored markers, and the actual QIIME 2 caches. Nextflow can reuse completed tasks only when the required cached state and outputs remain available.
+Keep the workflow revision (`-r`) and profiles from your original run; the example assumes that run used `2026.10.1`. Preserve `.nextflow/`, the work directory, stored markers, and the actual artifact caches. Nextflow can reuse completed tasks only when the required cached state and outputs remain available.
 
 When you change analysis parameters or input data, use a **new `runId`, output directory, and work directory** for the new analysis; do not assume that changing a parameter and adding `-resume` will recompute results represented by existing markers.
 

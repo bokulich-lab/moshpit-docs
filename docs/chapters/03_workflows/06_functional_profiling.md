@@ -108,7 +108,7 @@ qiime humann3 run-humann \
 
 ### Step A3 — Visualize results
 
-Convert the stratified HUMAnN tables into standard QIIME 2 feature tables using the [sapienns](#q2-plugin-sapienns) plugin ([`humann-pathway`](#q2-action-sapienns-humann-pathway), [`humann-genefamily`](#q2-action-sapienns-humann-genefamily), and [`metaphlan-taxon`](#q2-action-sapienns-metaphlan-taxon)):
+Convert the stratified HUMAnN tables into standard feature tables using the [sapienns](#q2-plugin-sapienns) plugin ([`humann-pathway`](#q2-action-sapienns-humann-pathway), [`humann-genefamily`](#q2-action-sapienns-humann-genefamily), and [`metaphlan-taxon`](#q2-action-sapienns-metaphlan-taxon)):
 
 ```{code} bash
 # Pathway abundances

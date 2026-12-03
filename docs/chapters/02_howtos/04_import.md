@@ -2,7 +2,7 @@
 # How to import data from other tools
 The MOSHPIT pipeline allows you to start working directly with the NGS reads, which you can take through various analysis, 
 like contig assembly, binning, and annotation. However, if you have already performed some of these steps outside of MOSHPIT, 
-you can import the results into an appropriate QIIME 2 artifact and continue from there. Below you can see some examples and 
+you can import the results into an appropriate artifact and continue from there. Below you can see some examples and 
 use cases where this may be relevant.
 
 ## Working with existing contigs
@@ -40,7 +40,7 @@ path = 'path/to/your/mag/directory/'
 for file in os.listdir(path):
     os.rename(os.path.join(path, file), os.path.join(path, f'{uuid4()}.fa')))
 ```
-Once you have renamed the MAGs, you can import them into a QIIME 2 artifact:
+Once you have renamed the MAGs, you can import them into an artifact:
 ```bash
 mosh tools cache-import \
     --cache ./cache \
@@ -72,7 +72,7 @@ mosh tools cache-import \
 
 ::::{aside}
 ```{note}
-Remember: you can import any existing data into QIIME 2 artifacts, as long as it matches the format required by the respective 
-QIIME 2 semantic type.
+Remember: you can import any existing data into artifacts, as long as it matches the format required by the respective 
+semantic type.
 ```
 ::::

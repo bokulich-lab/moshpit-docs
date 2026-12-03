@@ -6,7 +6,7 @@ authors:
 To perform the quality control we will use [fastp](https://doi.org/10.1093/bioinformatics/bty560) wrapped into a q2-fastp plugin. Below you will see two scenarios: how to run the analysis without performing any filtering to only generate a quality report and how to do both at the same time.
 
 ## Quality overview
-We can get an overview of the read quality by using the `process-seqs` action from the `fastp` QIIME 2 plugin. This command 
+We can get an overview of the read quality by using the `process-seqs` action from the `fastp` plugin. This command 
 will run [fastp](https://doi.org/10.1093/bioinformatics/bty560) without performing any trimming/filtering. To generate a report visualization we will then run the `visualize` command.
 ```{code} bash
 mosh fastp process-seqs \

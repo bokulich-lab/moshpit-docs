@@ -28,7 +28,7 @@ fastp runs for every sample; there is no workflow-level switch to skip it. The m
 | `deduplicate` | `false` | Set `true` to enable deduplication. |
 | `disableAdapterTrimming` | `true` | Set `false` to enable adapter trimming. |
 | `enableBaseCorrection` | `true` | Enable overlap-based base correction where applicable. |
-| `additionalFlags` | `""` | Additional flags passed to the QIIME 2 `fastp process-seqs` action. |
+| `additionalFlags` | `""` | Additional flags passed to the `fastp process-seqs` action. |
 
 For quality filtering with adapter trimming enabled:
 
@@ -42,7 +42,7 @@ read_qc:
     additionalFlags: ""
 ```
 
-`additionalFlags` must use the QIIME 2 action's options, rather than assuming that raw fastp command-line flags are accepted. Check `qiime fastp process-seqs --help` in your runtime. Samples with no reads left after fastp can be excluded while other samples continue; inspect sample counts as well as the final execution status.
+`additionalFlags` must use the action's options, rather than assuming that raw fastp command-line flags are accepted. Check `qiime fastp process-seqs --help` in your runtime. Samples with no reads left after fastp can be excluded while other samples continue; inspect sample counts as well as the final execution status.
 
 ## Host removal
 

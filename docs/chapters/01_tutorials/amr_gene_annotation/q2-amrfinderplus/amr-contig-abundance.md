@@ -9,7 +9,7 @@ In this section, we focus on estimating **per-sample abundances of AMR features*
 detected in assembled contigs. For this, we will estimate contig abundances from 
 read mappings, normalize them by contig length and link them to AMR annotations to 
 obtain an abundance table of AMR features across samples. This section uses plugins 
-included in the pathogenome and the MOSHPIT distribution of QIIME 2. You can find 
+included in the pathogenome and MOSHPIT distributions. You can find 
 detailed installation instructions on the 
 [rachis-library](https://library.rachis.org/quickstart).
 

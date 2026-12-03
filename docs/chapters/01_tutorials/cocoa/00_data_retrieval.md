@@ -31,11 +31,11 @@ the [SRA Toolkit](https://github.com/bokulich-lab/q2-fondue#mandatory-configurat
     wget -O metadata.tsv \
         https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/cocoa/metadata.tsv
     ```
-- create QIIME 2 cache in the current working directory:
+- create an artifact cache in the current working directory:
     ```{code} bash
     mosh tools cache-create --cache cache
     ```
-- import the file into a QIIME 2 artifact:
+- import the file into an artifact:
     ```{code} bash
     mosh tools cache-import \
         --type 'NCBIAccessionIDs' \

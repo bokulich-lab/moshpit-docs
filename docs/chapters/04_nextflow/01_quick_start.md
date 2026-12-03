@@ -23,7 +23,7 @@ id,forward,reverse
 Sample1,/absolute/path/Sample1_R1.fastq.gz,/absolute/path/Sample1_R2.fastq.gz
 ```
 
-Download the [example manifest](../../_static/nf-moshpit/manifest.csv) if useful. This workflow manifest differs from the QIIME 2 import manifest: its column names are exactly `id`, `forward`, and `reverse`.
+Download the [example manifest](../../_static/nf-moshpit/manifest.csv) if useful. This workflow manifest differs from the import manifest: its column names are exactly `id`, `forward`, and `reverse`.
 
 ## 3. Create `params.yml`
 
@@ -105,12 +105,12 @@ With the paths above, look for:
 
 | Result | Location |
 | --- | --- |
-| Combined QIIME 2 QC report | `/absolute/path/FirstRun/results/FirstRun-report.qzv` |
+| Combined QC report | `/absolute/path/FirstRun/results/FirstRun-report.qzv` |
 | MultiQC HTML report | `/absolute/path/FirstRun/results/multiqc/multiqc_report.html` |
 | Nextflow report, timeline, and trace; sample/read-count summaries | `/absolute/path/FirstRun/pipeline_info/` |
 | Processed reads for Sample1 | Cache `/absolute/path/FirstRun/caches/Sample1`, key `FirstRun_reads_fastp_Sample1` |
 
-Activate MOSHPIT to open the QIIME 2 report:
+Activate MOSHPIT to open the report:
 
 ```bash
 qiime tools view /absolute/path/FirstRun/results/FirstRun-report.qzv

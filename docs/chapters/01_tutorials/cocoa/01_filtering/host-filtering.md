@@ -17,7 +17,7 @@ For example, let's assume you are generating microbial sequence data from the ra
 Removal of contaminating reads can generally be done by mapping the reads to a reference database and filtering out the reads
 that map to it. In MOSHPIT this can be done by using the `filter-reads` action from the `quality-control` plugin. Before filtering
 we need to construct the index of the reference database that will be used by Bowtie 2:
-- start with the FASTA files containing the reference sequences - we will import them into a QIIME 2 artifact:
+- start with the FASTA files containing the reference sequences - we will import them into an artifact:
 ```{code} bash
 mosh tools cache-import \
     --cache cache \
@@ -42,7 +42,7 @@ mosh quality-control filter-reads \
 ## Human host reads
 Contaminating human reads can also be filtered out using the approach shown above by providing a human reference genome.
 Since a single human reference genome is not enough to cover all the human genetic diversity, it is recommended to use a
-collection of genomes represented by the human pangenome (https://doi.org/10.1038/s41467-025-56077-5). We have built a QIIME 2 `quality-control`
+collection of genomes represented by the human pangenome (https://doi.org/10.1038/s41467-025-56077-5). We have built a `quality-control`
 action, `filter-reads-pangenome`, which allows to first fetch the human pangenome sequence, combine it with the GRCh38 reference genome, build a combined 
 Bowtie 2 index and, finally, filter the reads against it. Next to the filtered reads, the action will also return the generated 
 index so that it can be used in any other experiments.

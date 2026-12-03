@@ -99,7 +99,7 @@ mosh annotate estimate-bracken \
     --verbose
 ```
 
-To remove the unclassified read fraction we can use the `filter-table` action from the `q2-taxa` QIIME 2 plugin:
+To remove the unclassified read fraction we can use the `filter-table` action from the `q2-taxa` plugin:
 ```{code} bash
 mosh taxa filter-table \
     --i-table cache:bracken_ft \

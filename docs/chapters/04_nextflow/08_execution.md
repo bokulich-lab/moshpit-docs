@@ -112,6 +112,6 @@ With Docker or Singularity, `container` is the general fallback. You can overrid
 
 For Skani, the selected image must provide q2-skani and its Skani executable. With Conda, install them in `condaEnv`. Startup validation probes the selected Conda environment with `qiime skani --help`.
 
-Prefer a complete base image and add overrides where required. Overrides must be compatible with the QIIME 2 artifacts passed between steps.
+Prefer a complete base image and add overrides where required. Overrides must be compatible with the artifacts passed between steps.
 
 **Next:** [Monitor outputs and resume a run](#nf-moshpit-results).
