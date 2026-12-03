@@ -22,7 +22,7 @@ survival and function of the microbes in various ecosystems. Annotating these ge
 contributions to nutrient cycles, disease processes, or specialized ecological functions, to name only a few examples.
 
 This workflow outlines the step-by-step process for functional annotation of MAGs or contigs using tools like EggNOG and 
-the Diamond aligner in QIIME2.
+the Diamond aligner in MOSHPIT.
 
 ```{note}
 Functional annotation can be performed on fully reconstructed **MAGs** or directly on **contigs** (the contiguous sequences 

@@ -6,7 +6,7 @@ authors:
 ---
 # 🍫 Cocoa fermentation
 
-This tutorial will guide you through the process of analyzing metagenomic data using QIIME 2 framework and MOSHPIT. 
+This tutorial will guide you through the process of analyzing metagenomic data using MOSHPIT. 
 The tutorial is divided into several chapters, each focusing on a different aspect of metagenomic data analysis. 
 We will use a small published dataset to demonstrate the capabilities of most of the methods available in MOSHPIT.
 

@@ -1,7 +1,7 @@
 (data-import)=
 # How to import data from other tools
 The MOSHPIT pipeline allows you to start working directly with the NGS reads, which you can take through various analysis, 
-like contig assembly, binning, and annotation. However, if you have already performed some of these steps outside of QIIME 2, 
+like contig assembly, binning, and annotation. However, if you have already performed some of these steps outside of MOSHPIT, 
 you can import the results into an appropriate QIIME 2 artifact and continue from there. Below you can see some examples and 
 use cases where this may be relevant.
 
@@ -59,7 +59,7 @@ mosh tools cache-import \
 for dereplicated MAGs. From here, you should be able to continue with the rest of the MOSHPIT pipeline as described in our tutorials.
 
 ## Importing other data
-If you have other data that you would like to import into QIIME 2, you can use the `qiime tools cache-import` command - no 
+If you have other data that you would like to import into MOSHPIT, you can use the `qiime tools cache-import` command - no 
 additional steps should be required. For example, you can import a set of Kraken 2 reports into a `SampleData[Kraken2Report % Properties('reads')]` 
 like this:
 ```bash

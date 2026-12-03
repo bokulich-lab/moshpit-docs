@@ -34,7 +34,7 @@ mosh tools cache-store \
     --key kraken2_db
 ```
 
-To bring external files into QIIME 2 *and* the cache in one step, use [`cache-import`](data-import) instead of `cache-store`.
+To bring external files into MOSHPIT *and* the cache in one step, use [`cache-import`](data-import) instead of `cache-store`.
 
 ---
 

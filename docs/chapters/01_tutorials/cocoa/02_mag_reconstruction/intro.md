@@ -19,7 +19,7 @@ microbial communities in various environments, providing insights into the diver
 uncultured microorganisms. Recovering MAGs involves assembling sequencing reads into contigs, binning contigs into draft 
 genomes, and evaluating their quality. Optionally, MAGs can be further dereplicated into a set of non-redundant genomes.
 
-This workflow describes a step-by-step process for MAGs recovery using QIIME2. Each command includes explanations of the 
+This workflow describes a step-by-step process for MAGs recovery using MOSHPIT. Each command includes explanations of the 
 parameters used.
 
 **For more information on the tools used in this workflow, refer to their official documentation:**

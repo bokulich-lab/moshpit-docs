@@ -67,7 +67,7 @@ SPAdes is generally more accurate but substantially slower and more memory-inten
 
 :::{seealso} **Starting from external contigs**
 :class: dropdown
-If you have contigs assembled outside of QIIME 2 (e.g., from a previous run), you can import them with:
+If you have contigs assembled outside of MOSHPIT (e.g., from a previous run), you can import them with:
 ```{code} bash
 mosh tools cache-import \
     --type 'SampleData[Contigs]' \
