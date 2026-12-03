@@ -19,7 +19,7 @@ width: 100%
 Schematic of current analysis workflows available in MOSHPIT.
 ```
 
-The following main plugins comprise the core of the MOSHPIT toolkit and are included in the [MOSHPIT distribution](https://library.qiime2.org/quickstart/moshpit):
+The following main plugins comprise the core of the MOSHPIT toolkit and are included in the [MOSHPIT distribution](https://library.rachis.org/quickstart/moshpit):
 ::::{grid} 1 1 2 3
 
 :::{card}

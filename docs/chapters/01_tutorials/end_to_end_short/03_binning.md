@@ -182,7 +182,7 @@ mosh mag evaluate-busco \
 
 The action above generated a result table and a neat visualization which will allow us to investigate the quality of all our genomes.
 
-Your visualization should look similar to [this one](https://view.qiime2.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/end-to-end/mags.qzv).
+Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/end-to-end/mags.qzv).
 
 Now that we evaluated the quality of our MAGs, we can use this information to filter out only the best ones. We do not 
 want to continue with MAGs of low quality (not very complete or highly contaminated) as it may lead to incorrect results 

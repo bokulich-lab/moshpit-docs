@@ -75,4 +75,4 @@ qiime metadata tabulate \
     --o-visualization amrfinderplus_annotations_tabulated.qzv
 ```
 
-Your visualization should look similar to [this one](https://view.qiime2.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/amrfinderplus_annotations_tabulated.qzv).
+Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/amrfinderplus_annotations_tabulated.qzv).

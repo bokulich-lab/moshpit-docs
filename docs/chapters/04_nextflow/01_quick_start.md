@@ -5,7 +5,7 @@ This first run imports **paired-end FASTQ files**, processes them with fastp, an
 
 ## 1. Prepare the software
 
-Install Nextflow in a fresh conda environment (for example, `conda create -n nf -c conda-forge nextflow`, then `conda activate nf`), or follow the [official Nextflow installation instructions](https://docs.seqera.io/nextflow/). Also prepare a [MOSHPIT 2026.10 environment](https://library.qiime2.org/quickstart/moshpit). This example uses conda; [Execution](#nf-moshpit-execution) gives Docker, Singularity, and Slurm alternatives.
+Install Nextflow in a fresh conda environment (for example, `conda create -n nf -c conda-forge nextflow`, then `conda activate nf`), or follow the [official Nextflow installation instructions](https://docs.seqera.io/nextflow/). Also prepare a [MOSHPIT 2026.10 environment](https://library.rachis.org/quickstart/moshpit). This example uses conda; [Execution](#nf-moshpit-execution) gives Docker, Singularity, and Slurm alternatives.
 
 ```bash
 nextflow -version

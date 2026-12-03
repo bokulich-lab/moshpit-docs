@@ -1,7 +1,7 @@
 (artifact-cache)=
 # How to use the artifact cache
 
-An [artifact cache](https://use.qiime2.org/en/stable/tutorials/use-the-artifact-cache/) lets you store QIIME 2 Results as unzipped directories on disk and refer to them by a key, instead of packing and unpacking `.qza` / `.qzv` files every time. That is especially useful for MOSHPIT: reference databases and intermediate artifacts are often very large, and many actions (including those run under [parsl](parsl)) benefit from reading data that is already decompressed in a shared location.
+An [artifact cache](https://use.rachis.org/en/stable/tutorials/use-the-artifact-cache/) lets you store QIIME 2 Results as unzipped directories on disk and refer to them by a key, instead of packing and unpacking `.qza` / `.qzv` files every time. That is especially useful for MOSHPIT: reference databases and intermediate artifacts are often very large, and many actions (including those run under [parsl](parsl)) benefit from reading data that is already decompressed in a shared location.
 
 The [analysis recipes](workflow-guides) in this documentation use the shorthand `cache:key`. That assumes a cache directory named `cache` in your current working directory. You can also pass a full path, e.g. `/scratch/shared/cache:kraken2_db`.
 
@@ -9,7 +9,7 @@ The [analysis recipes](workflow-guides) in this documentation use the shorthand 
 Do **not** edit or write files inside the cache directory by hand. Create, store, load, and remove entries only through the QIIME 2 tools described below. The only safe manual operation is deleting the entire top-level cache directory when you no longer need it.
 :::
 
-For a fuller walkthrough (including the Python API), see the official tutorial [Using an Artifact Cache](https://use.qiime2.org/en/stable/tutorials/use-the-artifact-cache/).
+For a fuller walkthrough (including the Python API), see the official tutorial [Using an Artifact Cache](https://use.rachis.org/en/stable/tutorials/use-the-artifact-cache/).
 
 ---
 
@@ -51,7 +51,7 @@ mosh annotate classify-kraken2 \
     --verbose
 ```
 
-If the cache lives in the current directory and is named `cache`, the analysis recipes shorten this further to `cache:reads`, `cache:contigs`, and so on. Visualization outputs are often left as `.qzv` files so you can open them in [QIIME 2 View](https://view.qiime2.org).
+If the cache lives in the current directory and is named `cache`, the analysis recipes shorten this further to `cache:reads`, `cache:contigs`, and so on. Visualization outputs are often left as `.qzv` files so you can open them in [rachis-view](https://view.rachis.org).
 
 ---
 

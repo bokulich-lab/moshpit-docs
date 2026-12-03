@@ -22,7 +22,7 @@ taxonomic composition of your samples in an interactive way. To export the Krake
 `````{tab-set}
 ````{tab-item} Direct export
 Support for extracting data out of the cache is not yet available but is coming soon! You can track the progress of 
-the issue [here](https://github.com/qiime2/qiime2/issues/822).
+the issue [here](https://github.com/rachis-org/rachis-cli/issues/350).
 ````
 
 ````{tab-item} Workaround 1: without using QIIME
@@ -61,7 +61,7 @@ described [here](https://merenlab.org/2016/11/08/pangenomics-v2/). To export the
 `````{tab-set}
 ````{tab-item} Direct export
 Support for extracting data out of the cache is not yet available but is coming soon! You can track the progress of 
-the issue [here](https://github.com/qiime2/qiime2/issues/822).
+the issue [here](https://github.com/rachis-org/rachis-cli/issues/350).
 ````
 
 ````{tab-item} Workaround 1: without using QIIME

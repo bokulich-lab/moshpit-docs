@@ -31,8 +31,8 @@ We will use the same `reads.qza` artifact generated in the [assembly section](as
 ```{attention}
 The functionality in this section is not available in the core MOSHPIT distribution.
 Instead, it is provided by the separate `q2-humann3` plugin. Installation and usage
-instructions are available from the QIIME 2 Library:
-<https://library.qiime2.org/plugins/bokulich-lab/q2-humann3>.
+instructions are available from the rachis-library:
+<https://library.rachis.org/plugins/bokulich-lab/q2-humann3>.
 ```
 
 ## Database preparation

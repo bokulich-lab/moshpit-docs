@@ -11,7 +11,7 @@ read mappings, normalize them by contig length and link them to AMR annotations 
 obtain an abundance table of AMR features across samples. This section uses plugins 
 included in the pathogenome and the MOSHPIT distribution of QIIME 2. You can find 
 detailed installation instructions on the 
-[QIIME 2 Library](https://library.qiime2.org/quickstart/).
+[rachis-library](https://library.rachis.org/quickstart).
 
 
 ## Build AMR feature table
@@ -96,7 +96,7 @@ mosh feature-table heatmap \
     --o-visualization amrfinderplus_heatmap.qzv
 ```
 
-Your visualization should look similar to [this one](https://view.qiime2.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/amrfinderplus_heatmap.qzv).
+Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/amrfinderplus_heatmap.qzv).
 
 ## Summarize abundances
 Lastly, we can generate a summarization of the AMR gene abundances.
@@ -107,7 +107,7 @@ mosh feature-table summarize \
   --o-visualization amrfinderplus_abundances_summary.qzv
 ```
 
-Your visualization should look similar to [this one](https://view.qiime2.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/amrfinderplus_abundances_summary.qzv).
+Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/amrfinderplus_abundances_summary.qzv).
 
 ```{tip} Tips
 - **No AMR hits?** Ensure the AMRFinderPlus database artifact is current and that 

@@ -112,7 +112,7 @@ qiime metadata tabulate \
     --o-visualization rgi_gene_annotations_reads_tabulated.qzv
 ```
 
-Your visualization should look similar to [this one](https://view.qiime2.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/amr_gene_annotations_reads_tabulated.qzv).
+Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/amr_annotation/amr_gene_annotations_reads_tabulated.qzv).
 
 
 The annotations include information like the gene names their gene family, drug 

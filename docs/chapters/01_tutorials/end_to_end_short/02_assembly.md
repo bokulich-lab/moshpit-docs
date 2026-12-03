@@ -92,7 +92,7 @@ mosh assembly evaluate-quast \
     --verbose
 ```
 
-Your visualization should look similar to [this one](https://view.qiime2.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/end-to-end/contigs-qc-quast.qzv).
+Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/end-to-end/contigs-qc-quast.qzv).
 
 There are many things to look at here! Don't worry, it is not our goal to try to understand all of that information, 
 though. Let's focus on the metrics we mentioned above - you will find them on the "QC report" tab, in the colorful table 
@@ -115,7 +115,7 @@ mosh assembly evaluate-contigs \
     --verbose
 ```
 
-Your visualization should look similar to [this one](https://view.qiime2.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/end-to-end/contigs-qc.qzv).
+Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/end-to-end/contigs-qc.qzv).
 
 :::
 

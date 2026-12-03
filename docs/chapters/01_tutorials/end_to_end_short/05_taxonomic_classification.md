@@ -91,7 +91,7 @@ mosh taxa barplot \
     --verbose
 ```
 
-Your visualization should look similar to [this one](https://view.qiime2.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/end-to-end/bracken-barplot.qzv).
+Your visualization should look similar to [this one](https://view.rachis.org/visualization/?src=https://raw.githubusercontent.com/bokulich-lab/moshpit-docs/main/docs/data/end-to-end/bracken-barplot.qzv).
 
 ## MAG-based classification
 It is also possible to classify the MAGs we recovered using Kraken 2. We can use the 
