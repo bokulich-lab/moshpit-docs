@@ -3,7 +3,7 @@
 Many of the QIIME 2 actions can be parallelized by executing actions on smaller subsets of the data 
 called **partitions**. To make use of parallelization, you will need a [parsl](https://parsl.readthedocs.io/en/stable/index.html) config file which 
 will define the resources available to the parallel execution. You can read more about how parallelization 
-works in QIIME 2 by heading to one of the following resources:
+works in `rachis` by heading to one of the following resources:
 
 - [parallel pipeline execution](https://use.rachis.org/en/stable/tutorials/parallel-pipeline/)
 - [pipeline configuration](https://use.rachis.org/en/stable/references/parallel-configuration/)

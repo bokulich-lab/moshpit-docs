@@ -39,4 +39,4 @@ Functional annotation can be highly resource-intensive. Ensure that your system 
 
 - EggNOG-mapper: [https://github.com/eggnogdb/eggnog-mapper](https://github.com/eggnogdb/eggnog-mapper)
 - DIAMOND: [https://github.com/bbuchfink/diamond](https://github.com/bbuchfink/diamond)
-- QIIME 2: [https://github.com/qiime2](https://github.com/qiime2)
+- `rachis`: [https://github.com/rachis-org](https://github.com/rachis-org)

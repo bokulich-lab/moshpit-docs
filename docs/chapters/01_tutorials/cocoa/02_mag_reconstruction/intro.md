@@ -31,4 +31,4 @@ parameters used.
 - BUSCO: [https://gitlab.com/ezlab/busco](https://gitlab.com/ezlab/busco)
 - Sourmash: [https://github.com/dib-lab/sourmash](https://github.com/dib-lab/sourmash)
 - Kraken2: [https://github.com/DerrickWood/kraken2](https://github.com/DerrickWood/kraken2)
-- QIIME 2: [https://github.com/qiime2](https://github.com/qiime2)
+- `rachis`: [https://github.com/rachis-org](https://github.com/rachis-org)

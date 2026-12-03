@@ -7,7 +7,7 @@ authors:
 # Whole metagenome analysis with MOSHPIT
 
 Welcome! 👋 __MOSHPIT__ (**MO**dular **SH**otgun metagenome **P**ipelines with **I**ntegrated provenance **T**racking) is a toolkit of plugins for whole 
-metagenome assembly, annotation, and analysis built on the microbiome multi-omics data science framework [QIIME 2](https://qiime2.org/). 
+metagenome assembly, annotation, and analysis built on the [`rachis`](https://rachis.org) data science framework. 
 MOSHPIT enables flexible, modular, fully reproducible workflows for read-based or assembly-based analysis of 
 metagenome data.
 
