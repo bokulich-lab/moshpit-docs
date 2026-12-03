@@ -47,7 +47,7 @@ These derived locations are configured in `nextflow.config`. Confirm the resolve
 View a visualization in an activated MOSHPIT environment:
 
 ```bash
-qiime tools view /scratch/Study1/results/Study1-report.qzv
+mosh tools view /scratch/Study1/results/Study1-report.qzv
 ```
 
 The read-count report counts FASTQ records across the read files in a cached sample. For paired-end data, that can count both mates; interpret the reported unit accordingly. Samples with empty outputs after QC or sample filtering can be excluded while the run continues. A successful Nextflow status does not by itself confirm that every input sample survived.
@@ -57,8 +57,8 @@ The read-count report counts FASTQ records across the read files in a cached sam
 List cache contents:
 
 ```bash
-qiime tools cache-status --cache /scratch/Study1/caches/main
-qiime tools cache-status --cache /scratch/Study1/caches/Sample1
+mosh tools cache-status --cache /scratch/Study1/caches/main
+mosh tools cache-status --cache /scratch/Study1/caches/Sample1
 ```
 
 Names generally start with `runId` and identify the stage, sample, and sometimes the primary binner or BUSCO lineage. For example, fastp-processed Sample1 reads use the key `Study1_reads_fastp_Sample1` in that sample's cache. The combined contig artifact uses `Study1_contigs` in the main cache.
@@ -66,7 +66,7 @@ Names generally start with `runId` and identify the stage, sample, and sometimes
 To save a cached result as a standalone artifact:
 
 ```bash
-qiime tools cache-fetch \
+mosh tools cache-fetch \
   --cache /scratch/Study1/caches/main \
   --key Study1_contigs \
   --output-path /scratch/Study1/contigs.qza

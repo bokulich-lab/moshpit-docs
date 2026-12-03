@@ -33,7 +33,7 @@ You can speed up this action by taking advantage of parsl parallelization suppor
 We will use the same config as for analyzing reads with q2-rgi.
 
 ```{code} bash
-qiime rgi kmer-query-reads-card \
+mosh rgi kmer-query-reads-card \
     --i-amr-annotations rgi_allele_annotations_reads.qza \
     --i-card-db card_db.qza \
     --i-kmer-db 15mer_db.qza \
@@ -46,7 +46,7 @@ qiime rgi kmer-query-reads-card \
 ````
 ````{tab-item} Without parsl parallelization
 ```{code} bash
-qiime rgi kmer-query-reads-card \
+mosh rgi kmer-query-reads-card \
     --i-amr-annotations rgi_allele_annotations_reads.qza \
     --i-card-db card_db.qza \
     --i-kmer-db 15mer_db.qza \
@@ -62,7 +62,7 @@ qiime rgi kmer-query-reads-card \
 Now we can tabulate the results with the `tabulate` visualizer.
 
 ```{code} bash
-qiime metadata tabulate \
+mosh metadata tabulate \
   --m-input-file reads_gene_kmer_analysis.qza \
   --o-visualization reads_gene_kmer_analysis_tabulated.qzv
 ```
@@ -79,7 +79,7 @@ You can speed up this action by taking advantage of parsl parallelization suppor
 We will use the same config as for analyzing reads with q2-rgi.
 
 ```{code} bash
-qiime rgi kmer-query-mags-card \
+mosh rgi kmer-query-mags-card \
     --i-amr-annotations rgi_annotations_mags.qza \
     --i-card-db card_db.qza \
     --i-kmer-db 15mer_db.qza \
@@ -92,7 +92,7 @@ qiime rgi kmer-query-mags-card \
 ````{tab-item} Without parsl parallelization
 
 ```{code} bash
-qiime rgi kmer-query-mags-card \
+mosh rgi kmer-query-mags-card \
     --i-amr-annotations rgi_annotations_mags.qza \
     --i-card-db card_db.qza \
     --i-kmer-db 15mer_db.qza \
@@ -107,7 +107,7 @@ qiime rgi kmer-query-mags-card \
 Now we can again tabulate the results with the `tabulate` visualizer.
 
 ```{code} bash
-qiime metadata tabulate \
+mosh metadata tabulate \
   --m-input-file mags_kmer_analysis.qza \
   --o-visualization mags_kmer_analysis_tabulated.qzv
 ```
@@ -126,7 +126,7 @@ benchmarks released by the developers of RGI please check the
 The action `kmer-build-card` can be used to build a custom k-mer database.
 
 ```{code} bash
-qiime rgi kmer-build-card \
+mosh rgi kmer-build-card \
     --i-card-db card_db.qza \
     --p-kmer-size 80 \
     --o-kmer-db 80mer_db.qza \

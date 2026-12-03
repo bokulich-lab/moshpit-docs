@@ -32,7 +32,7 @@ Verify things are working by running:
 docker run \
   -v $(pwd):/data \
   -it quay.io/qiime2/moshpit:2026.7 \
-  qiime info
+  mosh info
 ```
 ````
 `````

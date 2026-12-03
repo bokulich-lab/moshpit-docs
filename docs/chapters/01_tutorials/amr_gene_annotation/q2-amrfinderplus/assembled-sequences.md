@@ -13,7 +13,7 @@ First we need to fetch the AMRFinderPlus database with the `fetch-amrfinderplus-
 action. It automatically downloads the newest version of the database.
 
 ```{code} bash
-qiime amrfinderplus fetch-amrfinderplus-db \
+mosh amrfinderplus fetch-amrfinderplus-db \
     --o-amrfinderplus-db amrfinderplus-db.qza \
     --verbose
 ```
@@ -52,7 +52,7 @@ run AMRFinderPlus and interpret the results please consult the
 [AMRFinderPlus documentation](https://github.com/ncbi/amr/wiki).
 
 ```{code} bash
-qiime amrfinderplus annotate \
+mosh amrfinderplus annotate \
     --i-amrfinderplus-db amrfinderplus-db.qza \
     --i-sequences contigs.qza \
     --i-proteins proteins_contigs.qza \
@@ -70,7 +70,7 @@ With the `tabulate` visualizer of the q2-metadata plugin it is possible to gener
 tabular combined view of the AMR annotations.  
 
 ```{code} bash
-qiime metadata tabulate \
+mosh metadata tabulate \
     --m-input-file amrfinderplus_annotations.qza \
     --o-visualization amrfinderplus_annotations_tabulated.qzv
 ```

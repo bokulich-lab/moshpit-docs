@@ -19,7 +19,7 @@ more information about RGI and the perfect/strict/loose matches. The outputs inc
 the annotations in form of TXT files and as a feature table.
 
 ```{code} bash
-qiime rgi annotate-mags-card \
+mosh rgi annotate-mags-card \
     --i-mag mags.qza \
     --i-card-db card_db.qza \
     --p-alignment-tool DIAMOND \
@@ -34,7 +34,7 @@ With the `tabulate` visualizer of the q2-metadata plugin it is possible to gener
 tabular combined view of the AMR annotations.  
 
 ```{code} bash
-qiime metadata tabulate \
+mosh metadata tabulate \
   --m-input-file rgi_annotations_mags.qza \
   --o-visualization rgi_annotations_mags_tabulated.qzv
 ```

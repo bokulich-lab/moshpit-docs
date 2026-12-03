@@ -20,7 +20,7 @@ First we convert the AMRFinderPlus annotation results into a feature table that 
 indexed by contig IDs. **You have to run this step with the pathogenome distribution.** 
 
 ```{code} bash
-qiime amrfinderplus create-feature-table \
+mosh amrfinderplus create-feature-table \
     --i-annotations amrfinderplus_annotations.qza \
     --o-table amrfinderplus_annotations_ft.qza \
     --verbose

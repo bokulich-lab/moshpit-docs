@@ -231,7 +231,7 @@ After dereplication, you can apply quality filtering again to the dereplicated s
 :class: dropdown
 [q2-checkm](https://github.com/bokulich-lab/q2-checkm) uses the CheckM v1 marker gene approach and requires a separate installation:
 ```{code} bash
-qiime checkm evaluate-bins \
+mosh checkm evaluate-bins \
     --i-bins cache:mags \
     --p-threads 4 \
     --o-visualization checkm-results.qzv \

@@ -32,7 +32,7 @@ Use the [input examples](#nf-moshpit-inputs) to check the delimiter and column n
 (nf-moshpit-cache-input-issue)=
 ## Existing-cache input creates no partitions
 
-Run `qiime tools cache-status --cache /path/to/reads-cache` on the directory configured as `inputReadsCache`. Set `inputReads` to the key listed for the demultiplexed reads and check that the metadata IDs match the artifact's sample IDs.
+Run `mosh tools cache-status --cache /path/to/reads-cache` on the directory configured as `inputReadsCache`. Set `inputReads` to the key listed for the demultiplexed reads and check that the metadata IDs match the artifact's sample IDs.
 
 ## Report a reproducible issue
 

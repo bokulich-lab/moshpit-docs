@@ -8,12 +8,12 @@ You only need databases for the methods you enable. The [read-QC quick start](#n
 Use a persistent location accessible to all compute jobs. In an activated MOSHPIT environment:
 
 ```bash
-qiime tools cache-create --cache /data/reference-cache
-qiime tools cache-store \
+mosh tools cache-create --cache /data/reference-cache
+mosh tools cache-store \
   --cache /data/reference-cache \
   --artifact-path /data/kraken2-db.qza \
   --key kraken2_db
-qiime tools cache-status --cache /data/reference-cache
+mosh tools cache-status --cache /data/reference-cache
 ```
 
 Only run `cache-create` when creating a new cache. Store artifacts with the semantic type required by the consuming action. See [Using the artifact cache](#artifact-cache) for further cache operations.

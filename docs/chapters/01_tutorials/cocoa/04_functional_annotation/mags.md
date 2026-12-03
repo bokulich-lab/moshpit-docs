@@ -177,7 +177,7 @@ observed frequency of different CAZyme annotations in each sample. To do this we
 from the QIIME 2 distribution - see [here](https://library.rachis.org/quickstart/qiime2) for installation instructions.
 
 ```{code} bash
-qiime diversity beta \
+mosh diversity beta \
     --i-table cache:caz_ft \
     --p-metric braycurtis \
     --o-distance-matrix cache:caz_braycurtis_dist
@@ -185,13 +185,13 @@ qiime diversity beta \
 
 Next, we will perform principal coordinate analysis (PCoA) from the obtained Bray-curtis matrix.
 ```{code} bash
-qiime diversity pcoa \
+mosh diversity pcoa \
     --i-distance-matrix cache:caz_braycurtis_dist \
     --o-pcoa cache:caz_braycurtis_pcoa
 ```
 Visualization time! Let's plot the PCoA results.
 ```{code} bash
-qiime emperor plot \
+mosh emperor plot \
     --i-pcoa cache:caz_braycurtis_pcoa \
     --m-metadata-file metadata.tsv \
     --o-visualization results/caz-pcoa.qzv

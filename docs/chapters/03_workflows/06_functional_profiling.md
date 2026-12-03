@@ -52,17 +52,17 @@ HUMAnN 3 is provided by the separate [q2-humann3](https://library.rachis.org/plu
 Fetch the ChocoPhlAn, MetaPhlAn, and UniRef databases with `download-chocophlan-database`, `download-metaphlan-database`, and `download-translated-search-database`:
 
 ```{code} bash
-qiime humann3 download-chocophlan-database \
+mosh humann3 download-chocophlan-database \
     --o-database cache:chocophlan_db \
     --verbose
 
-qiime humann3 download-metaphlan-database \
+mosh humann3 download-metaphlan-database \
     --p-index latest \
     --p-cpus 4 \
     --o-database cache:metaphlan_db \
     --verbose
 
-qiime humann3 download-translated-search-database \
+mosh humann3 download-translated-search-database \
     --p-build uniref90_diamond \
     --o-database cache:uniref_db \
     --verbose
@@ -73,7 +73,7 @@ qiime humann3 download-translated-search-database \
 `````{tab-set}
 ````{tab-item} With parsl parallelization
 ```{code} bash
-qiime humann3 run-humann \
+mosh humann3 run-humann \
     --i-reads cache:reads \
     --i-nucleotide-database cache:chocophlan_db \
     --i-translated-search-database cache:uniref_db \
@@ -90,7 +90,7 @@ qiime humann3 run-humann \
 ````
 ````{tab-item} Without parallelization
 ```{code} bash
-qiime humann3 run-humann \
+mosh humann3 run-humann \
     --i-reads cache:reads \
     --i-nucleotide-database cache:chocophlan_db \
     --i-translated-search-database cache:uniref_db \
@@ -112,21 +112,21 @@ Convert the stratified HUMAnN tables into standard feature tables using the [sap
 
 ```{code} bash
 # Pathway abundances
-qiime sapienns humann-pathway \
+mosh sapienns humann-pathway \
     --i-pathway-table cache:humann_path_abundance \
     --p-destratify \
     --o-table cache:humann_pathways_table \
     --o-taxonomy cache:humann_pathways_taxonomy \
     --verbose
 
-qiime taxa barplot \
+mosh taxa barplot \
     --i-table cache:humann_pathways_table \
     --i-taxonomy cache:humann_pathways_taxonomy \
     --o-visualization humann-pathways-barplot.qzv \
     --verbose
 
 # Gene families
-qiime sapienns humann-genefamily \
+mosh sapienns humann-genefamily \
     --i-genefamily-table cache:humann_gene_families \
     --p-destratify \
     --o-table cache:humann_genefamilies_table \
@@ -134,14 +134,14 @@ qiime sapienns humann-genefamily \
     --verbose
 
 # MetaPhlAn taxonomic profile (species level)
-qiime sapienns metaphlan-taxon \
+mosh sapienns metaphlan-taxon \
     --i-stratified-table cache:humann_metaphlan_profile \
     --p-level 7 \
     --o-table cache:metaphlan_table \
     --o-taxonomy cache:metaphlan_taxonomy \
     --verbose
 
-qiime taxa barplot2 \
+mosh taxa barplot2 \
     --i-table cache:metaphlan_table \
     --i-taxonomy cache:metaphlan_taxonomy \
     --o-visualization metaphlan-barplot.qzv \

@@ -17,7 +17,7 @@ mosh tools cache-import \
     --input-path ./<directory with contig FASTA files>
 ```
 Some actions in the MOSHPIT pipeline assume that contig IDs are unique across your entire sample set. If this is not the case, 
-you may use the `qiime assembly rename-contigs` action to rename contigs with unique identifiers:
+you may use the `mosh assembly rename-contigs` action to rename contigs with unique identifiers:
 ```bash
 mosh assembly rename-contigs \
     --i-contigs ./cache:contigs \
@@ -59,7 +59,7 @@ mosh tools cache-import \
 for dereplicated MAGs. From here, you should be able to continue with the rest of the MOSHPIT pipeline as described in our tutorials.
 
 ## Importing other data
-If you have other data that you would like to import into MOSHPIT, you can use the `qiime tools cache-import` command - no 
+If you have other data that you would like to import into MOSHPIT, you can use the `mosh tools cache-import` command - no 
 additional steps should be required. For example, you can import a set of Kraken 2 reports into a `SampleData[Kraken2Report % Properties('reads')]` 
 like this:
 ```bash

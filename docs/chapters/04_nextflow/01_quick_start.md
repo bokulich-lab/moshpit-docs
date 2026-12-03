@@ -113,7 +113,7 @@ With the paths above, look for:
 Activate MOSHPIT to open the report:
 
 ```bash
-qiime tools view /absolute/path/FirstRun/results/FirstRun-report.qzv
+mosh tools view /absolute/path/FirstRun/results/FirstRun-report.qzv
 ```
 
 Inspect read retention and fastp quality metrics before adding analyses. A successful run can still exclude samples whose reads were all removed during QC. [Results and resuming](#nf-moshpit-results) explains how to inspect caches and save artifacts.

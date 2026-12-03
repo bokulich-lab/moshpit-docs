@@ -20,7 +20,7 @@ WildCARD databases are used to annotate sequences with ARGs, while the k-mer
 database is used to predict the taxonomic origin of ARGs.
 
 ```{code} bash
-qiime rgi fetch-card-db \
+mosh rgi fetch-card-db \
     --o-card-db card_db.qza \
     --o-61-mer-db 61mer_db.qza \
     --o-15-mer-db 15mer_db.qza \
@@ -70,7 +70,7 @@ max_blocks = 2
 ```
 You can then run the action in the following way:
 ```{code} bash
-qiime rgi annotate-reads-card \
+mosh rgi annotate-reads-card \
     --i-reads reads.qza \
     --i-card-db card_db.qza \
     --p-aligner kma \
@@ -85,7 +85,7 @@ qiime rgi annotate-reads-card \
 ````
 ````{tab-item} Without parsl parallelization
 ```{code} bash
-qiime rgi annotate-reads-card \
+mosh rgi annotate-reads-card \
     --i-reads reads.qza \
     --i-card-db card_db.qza \
     --p-aligner kma \
@@ -107,7 +107,7 @@ filtering, sorting, and exporting to common file formats. All AMR annotations fr
 q2-amrfinderplus and q2-rgi are supported to be used with the tabulate action. 
 
 ```{code} bash
-qiime metadata tabulate \
+mosh metadata tabulate \
     --m-input-file rgi_gene_annotations_reads.qza \
     --o-visualization rgi_gene_annotations_reads_tabulated.qzv
 ```
@@ -132,7 +132,7 @@ sample because of different gene lengths. The normalisation for gene length is n
 yet implemented.
 
 ```{code} bash
-qiime feature-table normalize \
+mosh feature-table normalize \
     --p-method cpm \
     --i-table rgi_gene_feature_table_reads.qza \
     --o-normalized-table rgi_gene_feature_table_readscpm.qza

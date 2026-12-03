@@ -47,7 +47,7 @@ inputReads: study_reads
 metadata: /data/samples.tsv
 ```
 
-The cached artifact should contain demultiplexed reads with the sample IDs you want to analyze. Inspect it with `qiime tools cache-status --cache /data/reads-cache`. To store an existing `.qza`, follow [the artifact-cache guide](#artifact-cache).
+The cached artifact should contain demultiplexed reads with the sample IDs you want to analyze. Inspect it with `mosh tools cache-status --cache /data/reads-cache`. To store an existing `.qza`, follow [the artifact-cache guide](#artifact-cache).
 
 ## SRA accessions with q2-fondue
 

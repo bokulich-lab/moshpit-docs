@@ -42,7 +42,7 @@ read_qc:
     additionalFlags: ""
 ```
 
-`additionalFlags` must use the action's options, rather than assuming that raw fastp command-line flags are accepted. Check `qiime fastp process-seqs --help` in your runtime. Samples with no reads left after fastp can be excluded while other samples continue; inspect sample counts as well as the final execution status.
+`additionalFlags` must use the action's options, rather than assuming that raw fastp command-line flags are accepted. Check `mosh fastp process-seqs --help` in your runtime. Samples with no reads left after fastp can be excluded while other samples continue; inspect sample counts as well as the final execution status.
 
 ## Host removal
 

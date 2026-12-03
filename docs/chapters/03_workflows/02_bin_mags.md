@@ -180,7 +180,7 @@ If you binned with SemiBin2, omit `--i-unbinned-contigs` from the command above.
 :class: dropdown
 [q2-checkm](https://github.com/bokulich-lab/q2-checkm) provides genome quality assessment using CheckM v1, an earlier but widely used marker-gene approach. It requires a separate installation:
 ```{code} bash
-qiime checkm evaluate-bins \
+mosh checkm evaluate-bins \
     --i-bins cache:mags \
     --p-threads 4 \
     --o-visualization checkm-results.qzv \
